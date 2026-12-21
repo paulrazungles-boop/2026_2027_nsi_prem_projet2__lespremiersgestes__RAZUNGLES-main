@@ -165,9 +165,14 @@ def normaliser_texte(texte):
     texte = "".join(texte_filtre)
     return " ".join(texte.split())
 
-def vectoriser_reponse(reponse, question):
-    """transforme la rep en 0 et 1"""
-    vecteur, _ = analyser_reponse(reponse, question)
+def vectoriser_reponse(notions_trouvees):
+    """transforme les notions trouvees en 0 et 1"""
+    vecteur = []
+    for trouvee in notions_trouvees:
+        if trouvee:
+            vecteur.append(1)
+        else:
+            vecteur.append(0)
     return vecteur
 
 
@@ -262,24 +267,47 @@ def chercher_formulation(proposition, notion):
     return False, doute
 
 
+def groupe_present_dans_reponse(groupe, propositions):
+    """cherche un groupe de mots dans toute la reponse"""
+    for proposition in propositions:
+        mots = proposition.split()
+        if groupes_presents([groupe], mots):
+            return True
+    return False
+
+
 def analyser_notion(notion, propositions):
     """cherche une notion dans les morceaux de la rep"""
-    trouvee = False
     incertain = False
     for proposition in propositions:
         exacte, doute = chercher_formulation(proposition, notion)
         if doute:
             incertain = True
         if exacte:
-            trouvee = True
-            continue
-        groupes = notion.get("groupes_mots", [])
-        if groupes_presents(groupes, proposition.split()):
-            if contient_negation(proposition) == notion.get("negation_requise", False):
-                trouvee = True
-            else:
-                incertain = True
-    return trouvee, incertain
+            return True, incertain
+
+    groupes = notion.get("groupes_mots", [])
+    tous_groupes_trouves = True
+    for groupe in groupes:
+        if not groupe_present_dans_reponse(groupe, propositions):
+            tous_groupes_trouves = False
+
+    if not groupes or not tous_groupes_trouves:
+        return False, incertain
+
+    negation_presente = False
+    for proposition in propositions:
+        groupes_dans_ce_morceau = False
+        mots = proposition.split()
+        for groupe in groupes:
+            if groupes_presents([groupe], mots):
+                groupes_dans_ce_morceau = True
+        if groupes_dans_ce_morceau and contient_negation(proposition):
+            negation_presente = True
+
+    if negation_presente == notion.get("negation_requise", False):
+        return True, incertain
+    return False, True
 
 
 def negation_comprise(proposition, notions):
@@ -298,13 +326,14 @@ def negation_comprise(proposition, notions):
 def analyser_reponse(reponse, question):
     """cherche les notions et les negations"""
     propositions = separer_propositions(reponse)
-    vecteur = []
+    notions_trouvees = []
     incertain = False
     for notion in question["notions"]:
         trouvee, doute = analyser_notion(notion, propositions)
-        vecteur.append(int(trouvee))
+        notions_trouvees.append(trouvee)
         if doute:
             incertain = True
+    vecteur = vectoriser_reponse(notions_trouvees)
     for proposition in propositions:
         if contient_negation(proposition):
             if not negation_comprise(proposition, question["notions"]):
@@ -315,8 +344,12 @@ def contient_negation(texte):
     """cherche les mots de negation"""
     texte_normalise = normaliser_texte(texte)
     texte_normalise = texte_normalise.split()
-    for mot_negatif in negation:
-        if mot_negatif in texte_normalise:
+    for i in range(len(texte_normalise)):
+        mot = texte_normalise[i]
+        if mot == "personne":
+            if "ne" in texte_normalise or "n" in texte_normalise:
+                return True
+        elif mot in negation:
             return True
     return False
 

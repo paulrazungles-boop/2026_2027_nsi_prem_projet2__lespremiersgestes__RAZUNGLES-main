@@ -1,6 +1,5 @@
 from flask import Flask, render_template, url_for, abort, request
 import json
-from knn import evaluer_question
 
 app = Flask(__name__)
 
@@ -36,6 +35,28 @@ def construire_slides(cours):
     return slides
 
 
+def evaluer_qcm(reponses_choisies, bonnes_reponses):
+    """compare les choix avec les reponses attendues"""
+    if len(reponses_choisies) == 0:
+        return "vide"
+
+    nombre_bonnes = 0
+    mauvaise_reponse = False
+
+    for reponse in reponses_choisies:
+        if reponse in bonnes_reponses:
+            nombre_bonnes = nombre_bonnes + 1
+        else:
+            mauvaise_reponse = True
+
+    if nombre_bonnes == len(bonnes_reponses) and mauvaise_reponse == False:
+        return "correcte"
+    elif nombre_bonnes > 0 and mauvaise_reponse == False:
+        return "partielle"
+    else:
+        return "incorrecte"
+
+
 @app.route("/cours/<identifiant>", defaults={"numero": 0}, methods=["GET", "POST"])
 @app.route("/cours/<identifiant>/slide/<int:numero>", methods=["GET", "POST"])
 def detail_cours(identifiant, numero):
@@ -50,11 +71,12 @@ def detail_cours(identifiant, numero):
 
     slide = slides[numero]
     score = None
-    reponse = ""
+    reponses_choisies = []
+
     if request.method == "POST" and slide["type"] == "quiz":
-        reponse = request.form.get("quiz", "")
-        id_quiz = identifiant + "_" + slide["contenu"]["id"]
-        score = evaluer_question(reponse, id_quiz)
+        reponses_choisies = request.form.getlist("reponse")
+        bonnes_reponses = slide["contenu"]["bonnes_reponses"]
+        score = evaluer_qcm(reponses_choisies, bonnes_reponses)
 
     return render_template(
         "detail_cours.html",
@@ -64,7 +86,7 @@ def detail_cours(identifiant, numero):
         total=len(slides),
         identifiant=identifiant,
         score=score,
-        reponse=reponse
+        reponses_choisies=reponses_choisies
     )
 
 

@@ -121,3 +121,37 @@ button:hover {
     text-align: center;
     margin: 25px 0;
 }
+
+.consigne-qcm {
+    background-color: #E2F3F2;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.choix-qcm {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background-color: #F4F7FA;
+    border: 1px solid #D3E1E9;
+    border-radius: 10px;
+    padding: 14px;
+    margin: 10px 0;
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+.choix-qcm input {
+    margin-top: 5px;
+}
+
+.slide form button {
+    margin-top: 12px;
+}
+
+.reponses-attendues {
+    background-color: #F4F7FA;
+    border-radius: 8px;
+    padding: 16px 16px 16px 36px;
+    line-height: 1.5;
+}

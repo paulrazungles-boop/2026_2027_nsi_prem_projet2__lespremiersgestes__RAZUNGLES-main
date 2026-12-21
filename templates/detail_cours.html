@@ -20,21 +20,44 @@
                 <p>{{ slide.contenu.explication }}</p>
             {% elif slide.type == "quiz" %}
                 <span class="etiquette">Quiz</span>
-                <h2>Quiz</h2>
+                <h2>Question</h2>
                 <p>{{ slide.contenu.question }}</p>
+                <p class="consigne-qcm">Coche toutes les réponses qui te semblent justes. Il peut y en avoir plusieurs.</p>
                 <form method="post">
-                    <label for="reponse">Ta réponse</label>
-                    <textarea id="reponse" name="quiz" required>{{ reponse }}</textarea>
+                    {% for choix in slide.contenu.choix %}
+                        <label class="choix-qcm">
+                            <input type="checkbox" name="reponse" value="{{ choix }}" {% if choix in reponses_choisies %}checked{% endif %}>
+                            <span>{{ choix }}</span>
+                        </label>
+                    {% endfor %}
                     <button>Valider</button>
                 </form>
+
                 {% if score == "correcte" %}
-                    <p class="message">Bravo, tu as compris !</p>
+                    <p class="message">Bravo, tu as trouvé toutes les bonnes réponses !</p>
+                    <p>{{ slide.contenu.reponse }}</p>
                 {% elif score == "partielle" %}
-                    <p class="message">Il manque un ou plusieurs éléments.</p>
+                    <p class="message">Tu as trouvé une partie des bonnes réponses. Regarde les réponses attendues.</p>
+                    <p>{{ slide.contenu.reponse }}</p>
+                    <ul class="reponses-attendues">
+                        {% for choix in slide.contenu.choix %}
+                            {% if choix in slide.contenu.bonnes_reponses %}
+                                <li>{{ choix }}</li>
+                            {% endif %}
+                        {% endfor %}
+                    </ul>
                 {% elif score == "incorrecte" %}
-                    <p class="message">Essaie encore.</p>
-                {% elif score == "a_verifier" %}
-                    <p class="message">Le système n’a pas pu évaluer ta réponse. Essaie de reformuler.</p>
+                    <p class="message">Certains choix sont faux. Regarde les réponses attendues et l’explication.</p>
+                    <p>{{ slide.contenu.reponse }}</p>
+                    <ul class="reponses-attendues">
+                        {% for choix in slide.contenu.choix %}
+                            {% if choix in slide.contenu.bonnes_reponses %}
+                                <li>{{ choix }}</li>
+                            {% endif %}
+                        {% endfor %}
+                    </ul>
+                {% elif score == "vide" %}
+                    <p class="message">Coche au moins une réponse avant de valider.</p>
                 {% endif %}
             {% elif slide.type == "memo" %}
                 <span class="etiquette">Mémo</span>

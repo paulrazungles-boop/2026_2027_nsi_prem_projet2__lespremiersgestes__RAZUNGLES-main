@@ -9706,7 +9706,11 @@
           "formulations": [
             "Le retrait peut aggraver le saignement.",
             "En le retirant on pourrait aggraver la lésion.",
-            "Il existe un risque d’aggravation de la blessure."
+            "Il existe un risque d’aggravation de la blessure.",
+            "Si on l'enlève la plaie risque de saigner fort.",
+            "Le retirer peut faire saigner davantage.",
+            "En l'enlevant on risque d'aggraver le saignement.",
+            "Enlever l'objet peut aggraver la blessure."
           ],
           "groupes_mots": [
             [
@@ -11098,13 +11102,15 @@
           "formulations": [
             "Je vérifie si elle répond.",
             "Je recherche une réaction aux sollicitations.",
-            "Je regarde si elle réagit quand je lui parle."
+            "Je regarde si elle réagit quand je lui parle.",
+            "On regarde si la personne réagit."
           ],
           "groupes_mots": [
             [
               "repond",
               "reaction",
-              "reagit"
+              "reagit",
+              "reagi"
             ],
             [
               "verifie",
@@ -11121,7 +11127,8 @@
           "formulations": [
             "Je vérifie si elle respire normalement.",
             "J’apprécie sa respiration.",
-            "Je recherche une respiration normale."
+            "Je recherche une respiration normale.",
+            "si elle respire"
           ],
           "groupes_mots": [
             [
@@ -14057,10 +14064,13 @@
             [
               "brutal",
               "progressif",
-              "comment",
               "facon",
-              "precise",
-              "decris"
+              "brutalement",
+              "progressivement",
+              "soudain",
+              "soudaine",
+              "graduel",
+              "graduellement"
             ]
           ],
           "negation_requise": false

@@ -40,17 +40,43 @@
       {
         "id": "quiz_01",
         "question": "Que risque-t-on en négligeant la protection avant de secourir ?",
-        "reponse": "Un nouvel accident peut toucher le témoin ou d’autres personnes et compliquer les secours."
+        "reponse": "Un nouvel accident peut toucher le témoin ou d’autres personnes et compliquer les secours.",
+        "choix": [
+          "Un nouvel accident peut blesser d’autres personnes et compliquer l’intervention.",
+          "Une fois la victime trouvée, les dangers autour n’ont plus d’importance.",
+          "Seuls les professionnels doivent penser à leur sécurité."
+        ],
+        "bonnes_reponses": [
+          "Un nouvel accident peut blesser d’autres personnes et compliquer l’intervention."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Pourquoi distinguer les observations des suppositions lors du relais ?",
-        "reponse": "Les professionnels ont besoin de faits fiables pour évaluer la situation."
+        "reponse": "Les professionnels ont besoin de faits fiables pour évaluer la situation.",
+        "choix": [
+          "Présenter une supposition comme une cause certaine.",
+          "Transmettre les faits réellement observés.",
+          "Préciser lorsqu’on ne connaît pas la cause."
+        ],
+        "bonnes_reponses": [
+          "Transmettre les faits réellement observés.",
+          "Préciser lorsqu’on ne connaît pas la cause."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Comment la surveillance complète-t-elle l’alerte ?",
-        "reponse": "Elle permet de repérer une aggravation et d’en informer les secours."
+        "reponse": "Elle permet de repérer une aggravation et d’en informer les secours.",
+        "choix": [
+          "Une fois l’appel passé, la surveillance n’est plus utile.",
+          "Surveiller permet de repérer une aggravation.",
+          "Il faut transmettre les changements aux secours."
+        ],
+        "bonnes_reponses": [
+          "Surveiller permet de repérer une aggravation.",
+          "Il faut transmettre les changements aux secours."
+        ]
       }
     ],
     "references": [
@@ -122,17 +148,45 @@
       {
         "id": "quiz_01",
         "question": "Une personne est près d’une installation électrique dangereuse. Quelle est ta priorité ?",
-        "reponse": "Ne pas toucher la victime tant que le danger électrique n’est pas supprimé, rester à distance et alerter."
+        "reponse": "Ne pas toucher la victime tant que le danger électrique n’est pas supprimé, rester à distance et alerter.",
+        "choix": [
+          "S’approcher pour déplacer la victime tout de suite.",
+          "Rester à distance, ne pas toucher l’installation et alerter.",
+          "Attendre que quelqu’un d’autre entre dans la zone."
+        ],
+        "bonnes_reponses": [
+          "Rester à distance, ne pas toucher l’installation et alerter."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Quelle différence entre signaler une zone dangereuse et s’y exposer ?",
-        "reponse": "Le signalement doit se faire depuis un endroit sûr, sans ajouter de victime."
+        "reponse": "Le signalement doit se faire depuis un endroit sûr, sans ajouter de victime.",
+        "choix": [
+          "Signaler le danger depuis un endroit sûr.",
+          "Entrer dans la zone pour montrer le danger de plus près.",
+          "Éviter de devenir soi-même une nouvelle victime."
+        ],
+        "bonnes_reponses": [
+          "Signaler le danger depuis un endroit sûr.",
+          "Éviter de devenir soi-même une nouvelle victime."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Quand peut-on envisager un dégagement d’urgence ?",
-        "reponse": "En présence d’un danger immédiat non maîtrisable, si la victime ne peut pas s’éloigner et si le dégagement est possible sans risque pour le sauveteur."
+        "reponse": "En présence d’un danger immédiat non maîtrisable, si la victime ne peut pas s’éloigner et si le dégagement est possible sans risque pour le sauveteur.",
+        "choix": [
+          "Le danger est immédiat et ne peut pas être maîtrisé.",
+          "La victime ne peut pas s’éloigner seule.",
+          "Le sauveteur peut agir sans se mettre en danger.",
+          "La victime a une petite blessure mais aucun danger autour."
+        ],
+        "bonnes_reponses": [
+          "Le danger est immédiat et ne peut pas être maîtrisé.",
+          "La victime ne peut pas s’éloigner seule.",
+          "Le sauveteur peut agir sans se mettre en danger."
+        ]
       }
     ],
     "references": [
@@ -211,17 +265,43 @@
       {
         "id": "quiz_01",
         "question": "Une publication non vérifiée annonce la fin de l’alerte. Comment décider de sortir ?",
-        "reponse": "Vérifier la fin d’alerte et les consignes auprès des autorités locales."
+        "reponse": "Vérifier la fin d’alerte et les consignes auprès des autorités locales.",
+        "choix": [
+          "Sortir dès qu’une publication non vérifiée dit que l’alerte est finie.",
+          "Attendre que la sirène s’arrête pour conclure que l’alerte est terminée.",
+          "Vérifier les consignes actuelles auprès des autorités locales."
+        ],
+        "bonnes_reponses": [
+          "Vérifier les consignes actuelles auprès des autorités locales."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Une alerte demande de rester à l’abri alors qu’un proche est ailleurs. Quelle source utiliser pour savoir quoi faire ?",
-        "reponse": "Les consignes officielles locales et le plan de sécurité préparé à l’avance."
+        "reponse": "Les consignes officielles locales et le plan de sécurité préparé à l’avance.",
+        "choix": [
+          "Les consignes officielles locales.",
+          "Une ancienne publication partagée sur un réseau social.",
+          "Le plan de sécurité préparé à l’avance avec ses proches."
+        ],
+        "bonnes_reponses": [
+          "Les consignes officielles locales.",
+          "Le plan de sécurité préparé à l’avance avec ses proches."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Pourquoi les consignes de Nouvelle-Calédonie peuvent-elles différer de celles de métropole ?",
-        "reponse": "Les risques, les dispositifs d’alerte et les consignes locales peuvent varier."
+        "reponse": "Les risques, les dispositifs d’alerte et les consignes locales peuvent varier.",
+        "choix": [
+          "Les risques et les dispositifs d’alerte peuvent varier selon le territoire.",
+          "Les consignes sont toujours identiques dans tous les territoires.",
+          "Les autorités locales adaptent les informations aux risques présents."
+        ],
+        "bonnes_reponses": [
+          "Les risques et les dispositifs d’alerte peuvent varier selon le territoire.",
+          "Les autorités locales adaptent les informations aux risques présents."
+        ]
       }
     ],
     "references": [
@@ -307,17 +387,48 @@
       {
         "id": "quiz_01",
         "question": "Prépare un message d’alerte pour une personne inconsciente au deuxième étage d’un lycée.",
-        "reponse": "Indiquer l’adresse, le bâtiment, l’étage, l’absence de réaction, la respiration observée, le nombre de victimes et un numéro de rappel."
+        "reponse": "Indiquer l’adresse, le bâtiment, l’étage, l’absence de réaction, la respiration observée, le nombre de victimes et un numéro de rappel.",
+        "choix": [
+          "Donner l’adresse, le bâtiment et l’étage.",
+          "Décrire l’état observé et la respiration sans inventer de diagnostic.",
+          "Préciser le nombre de victimes.",
+          "Fournir un numéro où les secours peuvent rappeler.",
+          "Donner une cause supposée comme si elle était certaine."
+        ],
+        "bonnes_reponses": [
+          "Donner l’adresse, le bâtiment et l’étage.",
+          "Décrire l’état observé et la respiration sans inventer de diagnostic.",
+          "Préciser le nombre de victimes.",
+          "Fournir un numéro où les secours peuvent rappeler."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Un témoin ne connaît pas le diagnostic. Comment doit-il décrire la situation ?",
-        "reponse": "Transmettre les faits observés, le lieu et l’état de la personne sans inventer de diagnostic."
+        "reponse": "Transmettre les faits observés, le lieu et l’état de la personne sans inventer de diagnostic.",
+        "choix": [
+          "Transmettre les faits observés, le lieu et l’état de la personne.",
+          "Inventer un diagnostic pour aider les secours à aller plus vite.",
+          "Dire clairement quand on ne connaît pas la cause."
+        ],
+        "bonnes_reponses": [
+          "Transmettre les faits observés, le lieu et l’état de la personne.",
+          "Dire clairement quand on ne connaît pas la cause."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Pourquoi faut-il signaler un changement après le premier appel ?",
-        "reponse": "Les secours peuvent adapter leurs consignes et leur intervention à l’évolution de l’état."
+        "reponse": "Les secours peuvent adapter leurs consignes et leur intervention à l’évolution de l’état.",
+        "choix": [
+          "Signaler rapidement l’évolution observée.",
+          "Les secours peuvent adapter leurs consignes à ce changement.",
+          "Ne rien signaler après le premier appel."
+        ],
+        "bonnes_reponses": [
+          "Signaler rapidement l’évolution observée.",
+          "Les secours peuvent adapter leurs consignes à ce changement."
+        ]
       }
     ],
     "references": [
@@ -389,17 +500,46 @@
       {
         "id": "quiz_01",
         "question": "Pourquoi la surveillance doit-elle continuer après un premier geste ?",
-        "reponse": "La victime peut s’aggraver ou le geste peut perdre son efficacité."
+        "reponse": "La victime peut s’aggraver ou le geste peut perdre son efficacité.",
+        "choix": [
+          "La victime peut s’aggraver.",
+          "Un geste peut perdre son efficacité.",
+          "Après un premier geste, on peut partir sans vérifier l’état."
+        ],
+        "bonnes_reponses": [
+          "La victime peut s’aggraver.",
+          "Un geste peut perdre son efficacité."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Comment préserver l’intimité d’une victime en public ?",
-        "reponse": "Limiter les regards inutiles, expliquer les gestes et ne partager que les informations nécessaires."
+        "reponse": "Limiter les regards inutiles, expliquer les gestes et ne partager que les informations nécessaires.",
+        "choix": [
+          "Limiter les regards inutiles.",
+          "Expliquer les gestes à la victime.",
+          "Partager seulement les informations nécessaires.",
+          "Publier la situation pour demander de l’aide."
+        ],
+        "bonnes_reponses": [
+          "Limiter les regards inutiles.",
+          "Expliquer les gestes à la victime.",
+          "Partager seulement les informations nécessaires."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Une personne devient plus somnolente pendant l’attente. Quelle information transmettre ?",
-        "reponse": "Signaler immédiatement la modification de la conscience et vérifier la respiration selon les consignes des secours."
+        "reponse": "Signaler immédiatement la modification de la conscience et vérifier la respiration selon les consignes des secours.",
+        "choix": [
+          "Signaler le changement de conscience.",
+          "Vérifier la respiration en suivant les consignes des secours.",
+          "La somnolence n’a pas besoin d’être signalée."
+        ],
+        "bonnes_reponses": [
+          "Signaler le changement de conscience.",
+          "Vérifier la respiration en suivant les consignes des secours."
+        ]
       }
     ],
     "references": [
@@ -478,17 +618,44 @@
       {
         "id": "quiz_01",
         "question": "Une personne tousse fortement et parle. Pourquoi la surveiller plutôt que pratiquer des compressions ?",
-        "reponse": "L’air passe encore et la toux peut expulser le corps étranger. Une aggravation reste possible."
+        "reponse": "L’air passe encore et la toux peut expulser le corps étranger. Une aggravation reste possible.",
+        "choix": [
+          "L’air passe encore et la toux peut aider à expulser l’objet.",
+          "Il faut surveiller une possible aggravation.",
+          "Il faut pratiquer immédiatement des compressions même si la toux est efficace."
+        ],
+        "bonnes_reponses": [
+          "L’air passe encore et la toux peut aider à expulser l’objet.",
+          "Il faut surveiller une possible aggravation."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Quels gestes changent chez le nourrisson ?",
-        "reponse": "Les compressions abdominales sont remplacées par des compressions thoraciques adaptées, après les claques dans le dos si nécessaire."
+        "reponse": "Les compressions abdominales sont remplacées par des compressions thoraciques adaptées, après les claques dans le dos si nécessaire.",
+        "choix": [
+          "Les gestes doivent être adaptés à l’âge du nourrisson.",
+          "Après les claques dans le dos si nécessaire, les compressions adaptées sont thoraciques.",
+          "On applique toujours exactement les gestes d’un adulte."
+        ],
+        "bonnes_reponses": [
+          "Les gestes doivent être adaptés à l’âge du nourrisson.",
+          "Après les claques dans le dos si nécessaire, les compressions adaptées sont thoraciques."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Pourquoi demander un avis après une désobstruction réussie ?",
-        "reponse": "Un corps étranger résiduel ou une lésion liée aux manœuvres peut nécessiter un examen."
+        "reponse": "Un corps étranger résiduel ou une lésion liée aux manœuvres peut nécessiter un examen.",
+        "choix": [
+          "Un morceau peut rester coincé malgré l’amélioration.",
+          "Les manœuvres peuvent provoquer une lésion à vérifier.",
+          "Si la personne tousse, aucun avis ne peut être utile."
+        ],
+        "bonnes_reponses": [
+          "Un morceau peut rester coincé malgré l’amélioration.",
+          "Les manœuvres peuvent provoquer une lésion à vérifier."
+        ]
       }
     ],
     "references": [
@@ -574,17 +741,48 @@
       {
         "id": "quiz_01",
         "question": "Une personne comprime elle-même une plaie qui saigne abondamment. Que dois-tu encore organiser ?",
-        "reponse": "L’alerte, le maintien de la compression et la surveillance."
+        "reponse": "L’alerte, le maintien de la compression et la surveillance.",
+        "choix": [
+          "Maintenir la compression de la plaie.",
+          "Organiser l’alerte.",
+          "Surveiller l’état de la personne.",
+          "Relâcher la pression régulièrement pour regarder la plaie."
+        ],
+        "bonnes_reponses": [
+          "Maintenir la compression de la plaie.",
+          "Organiser l’alerte.",
+          "Surveiller l’état de la personne."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Un objet est enfoncé dans une plaie qui saigne. Pourquoi ne pas l’enlever ?",
-        "reponse": "Le retrait peut aggraver la lésion ou le saignement. Il faut suivre les consignes des secours."
+        "reponse": "Le retrait peut aggraver la lésion ou le saignement. Il faut suivre les consignes des secours.",
+        "choix": [
+          "Le retrait peut aggraver la lésion ou le saignement.",
+          "Laisser l’objet en place et suivre les consignes des secours.",
+          "Retirer rapidement l’objet pour nettoyer la plaie."
+        ],
+        "bonnes_reponses": [
+          "Le retrait peut aggraver la lésion ou le saignement.",
+          "Laisser l’objet en place et suivre les consignes des secours."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Dans quel cas un garrot peut-il être envisagé ?",
-        "reponse": "Pour une hémorragie d’un membre si la compression est impossible ou inefficace, selon la formation ou les consignes des secours."
+        "reponse": "Pour une hémorragie d’un membre si la compression est impossible ou inefficace, selon la formation ou les consignes des secours.",
+        "choix": [
+          "Une hémorragie importante touche un membre.",
+          "La compression est impossible ou ne contrôle pas le saignement.",
+          "Le garrot s’utilise aussi pour une petite éraflure.",
+          "Suivre la formation et les consignes des secours."
+        ],
+        "bonnes_reponses": [
+          "Une hémorragie importante touche un membre.",
+          "La compression est impossible ou ne contrôle pas le saignement.",
+          "Suivre la formation et les consignes des secours."
+        ]
       }
     ],
     "references": [
@@ -671,17 +869,44 @@
       {
         "id": "quiz_01",
         "question": "Quelles deux observations orientent la décision après une absence de réponse ?",
-        "reponse": "La réaction aux sollicitations et la présence ou non d’une respiration normale."
+        "reponse": "La réaction aux sollicitations et la présence ou non d’une respiration normale.",
+        "choix": [
+          "La réaction aux sollicitations.",
+          "La présence d’une respiration normale.",
+          "La personne a les yeux fermés, donc elle est forcément inconsciente."
+        ],
+        "bonnes_reponses": [
+          "La réaction aux sollicitations.",
+          "La présence d’une respiration normale."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Pourquoi surveiller sans interruption une personne inconsciente qui respire ?",
-        "reponse": "Sa respiration peut devenir anormale ou s’arrêter."
+        "reponse": "Sa respiration peut devenir anormale ou s’arrêter.",
+        "choix": [
+          "La respiration peut devenir anormale.",
+          "La respiration peut s’arrêter.",
+          "Une personne inconsciente qui respire n’a plus besoin d’être surveillée."
+        ],
+        "bonnes_reponses": [
+          "La respiration peut devenir anormale.",
+          "La respiration peut s’arrêter."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Pourquoi préciser le contexte traumatique aux secours ?",
-        "reponse": "Il peut imposer des précautions pour limiter les mouvements et adapter la position."
+        "reponse": "Il peut imposer des précautions pour limiter les mouvements et adapter la position.",
+        "choix": [
+          "Le contexte peut changer les précautions à prendre.",
+          "Il peut être important de limiter les mouvements.",
+          "Le contexte traumatique ne sert jamais aux secours."
+        ],
+        "bonnes_reponses": [
+          "Le contexte peut changer les précautions à prendre.",
+          "Il peut être important de limiter les mouvements."
+        ]
       }
     ],
     "references": [
@@ -775,17 +1000,45 @@
       {
         "id": "quiz_01",
         "question": "Une personne ne répond pas et présente une respiration agonique. Quelles actions sont prioritaires ?",
-        "reponse": "Alerter immédiatement, commencer la réanimation et faire apporter un défibrillateur."
+        "reponse": "Alerter immédiatement, commencer la réanimation et faire apporter un défibrillateur.",
+        "choix": [
+          "Alerter immédiatement.",
+          "Commencer la réanimation.",
+          "Faire apporter un défibrillateur.",
+          "Attendre que la respiration agonique s’arrête avant d’agir."
+        ],
+        "bonnes_reponses": [
+          "Alerter immédiatement.",
+          "Commencer la réanimation.",
+          "Faire apporter un défibrillateur."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Quel rythme et quelle profondeur viser chez l’adulte ?",
-        "reponse": "100 à 120 compressions par minute, environ 5 cm de profondeur sans dépasser 6 cm."
+        "reponse": "100 à 120 compressions par minute, environ 5 cm de profondeur sans dépasser 6 cm.",
+        "choix": [
+          "100 à 120 compressions par minute et environ 5 cm, sans dépasser 6 cm.",
+          "60 compressions par minute et environ 2 cm.",
+          "150 compressions par minute et environ 8 cm."
+        ],
+        "bonnes_reponses": [
+          "100 à 120 compressions par minute et environ 5 cm, sans dépasser 6 cm."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Que faire pendant l’analyse du défibrillateur puis après sa décision ?",
-        "reponse": "Ne pas toucher la victime pendant l’analyse ou le choc, puis reprendre immédiatement les compressions."
+        "reponse": "Ne pas toucher la victime pendant l’analyse ou le choc, puis reprendre immédiatement les compressions.",
+        "choix": [
+          "Ne toucher personne pendant l’analyse et le choc.",
+          "Reprendre immédiatement les compressions après la décision de l’appareil.",
+          "Arrêter définitivement les compressions si l’appareil ne conseille pas de choc."
+        ],
+        "bonnes_reponses": [
+          "Ne toucher personne pendant l’analyse et le choc.",
+          "Reprendre immédiatement les compressions après la décision de l’appareil."
+        ]
       }
     ],
     "references": [
@@ -865,17 +1118,48 @@
       {
         "id": "quiz_01",
         "question": "Une personne présente une douleur thoracique inhabituelle. Que transmets-tu et quelle priorité ?",
-        "reponse": "Alerter rapidement, décrire la douleur, son début, les signes associés et la localisation."
+        "reponse": "Alerter rapidement, décrire la douleur, son début, les signes associés et la localisation.",
+        "choix": [
+          "Alerter rapidement.",
+          "Décrire le début, la localisation et les signes associés.",
+          "Éviter d’inventer la cause de la douleur.",
+          "Attendre de connaître le diagnostic avant d’alerter."
+        ],
+        "bonnes_reponses": [
+          "Alerter rapidement.",
+          "Décrire le début, la localisation et les signes associés.",
+          "Éviter d’inventer la cause de la douleur."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Pourquoi éviter de donner le traitement d’une autre personne ?",
-        "reponse": "Il peut être inadapté ou dangereux. Suivre les consignes médicales."
+        "reponse": "Il peut être inadapté ou dangereux. Suivre les consignes médicales.",
+        "choix": [
+          "Le traitement d’une autre personne peut être inadapté ou dangereux.",
+          "Suivre les consignes médicales et des secours.",
+          "Donner le médicament disponible le plus proche."
+        ],
+        "bonnes_reponses": [
+          "Le traitement d’une autre personne peut être inadapté ou dangereux.",
+          "Suivre les consignes médicales et des secours."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Quels éléments surveiller après un malaise ?",
-        "reponse": "La conscience, la respiration, les symptômes et tout signe d’aggravation."
+        "reponse": "La conscience, la respiration, les symptômes et tout signe d’aggravation.",
+        "choix": [
+          "Surveiller la conscience.",
+          "Surveiller la respiration.",
+          "Noter les symptômes et les signes d’aggravation.",
+          "Ne plus regarder l’état après le premier appel."
+        ],
+        "bonnes_reponses": [
+          "Surveiller la conscience.",
+          "Surveiller la respiration.",
+          "Noter les symptômes et les signes d’aggravation."
+        ]
       }
     ],
     "references": [
@@ -968,17 +1252,48 @@
       {
         "id": "quiz_01",
         "question": "Quels éléments rendent une brûlure préoccupante même si elle fait peu mal ?",
-        "reponse": "Sa profondeur, son étendue, sa localisation et sa cause, notamment électrique ou chimique."
+        "reponse": "Sa profondeur, son étendue, sa localisation et sa cause, notamment électrique ou chimique.",
+        "choix": [
+          "La profondeur et l’étendue.",
+          "La localisation.",
+          "La cause, par exemple électrique ou chimique.",
+          "La douleur seule suffit à dire si une brûlure est grave."
+        ],
+        "bonnes_reponses": [
+          "La profondeur et l’étendue.",
+          "La localisation.",
+          "La cause, par exemple électrique ou chimique."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Comment réagir face à une brûlure thermique grave récente ?",
-        "reponse": "Écarter le danger sans risque, refroidir la zone à l’eau tempérée, alerter immédiatement et suivre les consignes."
+        "reponse": "Écarter le danger sans risque, refroidir la zone à l’eau tempérée, alerter immédiatement et suivre les consignes.",
+        "choix": [
+          "Écarter le danger si cela peut se faire sans risque.",
+          "Refroidir la brûlure à l’eau tempérée.",
+          "Alerter rapidement et suivre les consignes.",
+          "Appliquer de la glace directement sur la brûlure."
+        ],
+        "bonnes_reponses": [
+          "Écarter le danger si cela peut se faire sans risque.",
+          "Refroidir la brûlure à l’eau tempérée.",
+          "Alerter rapidement et suivre les consignes."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Pourquoi ne pas arracher les vêtements collés à la peau ?",
-        "reponse": "Le retrait peut aggraver la lésion."
+        "reponse": "Le retrait peut aggraver la lésion.",
+        "choix": [
+          "Éviter d’arracher le vêtement collé.",
+          "Le retrait peut aggraver la lésion.",
+          "Tirer doucement sur le tissu pour le décoller."
+        ],
+        "bonnes_reponses": [
+          "Éviter d’arracher le vêtement collé.",
+          "Le retrait peut aggraver la lésion."
+        ]
       }
     ],
     "references": [
@@ -1058,17 +1373,44 @@
       {
         "id": "quiz_01",
         "question": "Une personne a mal au cou après une chute. Quelle précaution prendre ?",
-        "reponse": "Éviter de la déplacer inutilement et suivre les consignes des secours."
+        "reponse": "Éviter de la déplacer inutilement et suivre les consignes des secours.",
+        "choix": [
+          "Éviter de déplacer la personne inutilement.",
+          "Suivre les consignes des secours.",
+          "Demander à la personne de tourner le cou pour tester sa douleur."
+        ],
+        "bonnes_reponses": [
+          "Éviter de déplacer la personne inutilement.",
+          "Suivre les consignes des secours."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Pourquoi un traumatisme peut-il être grave sans déformation visible ?",
-        "reponse": "Des lésions internes peuvent être présentes ou se révéler plus tard."
+        "reponse": "Des lésions internes peuvent être présentes ou se révéler plus tard.",
+        "choix": [
+          "Une lésion interne peut exister sans déformation visible.",
+          "Certaines conséquences peuvent apparaître plus tard.",
+          "Sans déformation, il n’y a jamais de lésion grave."
+        ],
+        "bonnes_reponses": [
+          "Une lésion interne peut exister sans déformation visible.",
+          "Certaines conséquences peuvent apparaître plus tard."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Que ne faut-il pas faire face à un membre déformé ?",
-        "reponse": "Le remettre en place ou demander des mouvements pour tester sa solidité."
+        "reponse": "Le remettre en place ou demander des mouvements pour tester sa solidité.",
+        "choix": [
+          "Éviter de remettre le membre en place.",
+          "Ne pas demander de mouvements pour tester sa solidité.",
+          "Forcer le membre à retrouver sa position normale."
+        ],
+        "bonnes_reponses": [
+          "Éviter de remettre le membre en place.",
+          "Ne pas demander de mouvements pour tester sa solidité."
+        ]
       }
     ],
     "references": [
@@ -1154,17 +1496,50 @@
       {
         "id": "quiz_01",
         "question": "Quelle différence fais-tu entre une éraflure superficielle et une plaie profonde ?",
-        "reponse": "La profondeur, la localisation et le saignement peuvent rendre la seconde urgente."
+        "reponse": "La profondeur, la localisation et le saignement peuvent rendre la seconde urgente.",
+        "choix": [
+          "La profondeur de la plaie.",
+          "Sa localisation.",
+          "L’importance du saignement.",
+          "Une plaie est toujours sans gravité si elle paraît petite."
+        ],
+        "bonnes_reponses": [
+          "La profondeur de la plaie.",
+          "Sa localisation.",
+          "L’importance du saignement."
+        ]
       },
       {
         "id": "quiz_02",
         "question": "Quels signes peuvent évoquer une infection dans les jours suivants ?",
-        "reponse": "Une rougeur qui s’étend, une douleur ou une chaleur croissante, un écoulement ou de la fièvre."
+        "reponse": "Une rougeur qui s’étend, une douleur ou une chaleur croissante, un écoulement ou de la fièvre.",
+        "choix": [
+          "Une rougeur qui s’étend.",
+          "Une douleur ou une chaleur qui augmente.",
+          "Un écoulement ou de la fièvre.",
+          "Une petite rougeur qui disparaît signifie toujours une infection."
+        ],
+        "bonnes_reponses": [
+          "Une rougeur qui s’étend.",
+          "Une douleur ou une chaleur qui augmente.",
+          "Un écoulement ou de la fièvre."
+        ]
       },
       {
         "id": "quiz_03",
         "question": "Une plaie grave contient un objet. Quelle précaution essentielle prendre ?",
-        "reponse": "Ne pas le retirer, alerter et suivre les consignes pour limiter le saignement."
+        "reponse": "Ne pas le retirer, alerter et suivre les consignes pour limiter le saignement.",
+        "choix": [
+          "Laisser l’objet en place.",
+          "Alerter les secours.",
+          "Suivre leurs consignes pour limiter le saignement.",
+          "Retirer l’objet pour vérifier la profondeur."
+        ],
+        "bonnes_reponses": [
+          "Laisser l’objet en place.",
+          "Alerter les secours.",
+          "Suivre leurs consignes pour limiter le saignement."
+        ]
       }
     ],
     "references": [
