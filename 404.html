@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page introuvable</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='static.css') }}">
+</head>
+<body>
+    <h1>Page introuvable</h1>
+    <p>Cette page n'existe pas.</p>
+    <div class="button">
+        <a href="{{ url_for('accueil') }}">Retour à l'accueil</a>
+    </div>
+</body>
+</html>

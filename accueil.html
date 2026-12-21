@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Les Premiers Gestes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='static.css') }}">
+</head>
+<body>
+    <h1>Les Premiers Gestes</h1>
+    <p>Apprends les gestes qui sauvent.</p>
+    <div class="button">
+        <a href="{{ url_for('cours') }}">Cours</a>
+        <button disabled>Travaux pratiques</button>
+    </div>
+</body>
+</html>

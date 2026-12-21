@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ cours.title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='static.css') }}">
+</head>
+<body>
+    <div class="page-cours">
+        <p class="sur-titre">Les Premiers Gestes</p>
+        <h1>{{ cours.title }}</h1>
+        <p class="progression">Slide {{ numero + 1 }} / {{ total }}</p>
+        <progress value="{{ numero + 1 }}" max="{{ total }}"></progress>
+
+        <div class="slide">
+            {% if slide.type == "etape" %}
+                <span class="etiquette">Cours</span>
+                <h2>{{ slide.contenu.titre }}</h2>
+                <p>{{ slide.contenu.explication }}</p>
+            {% elif slide.type == "quiz" %}
+                <span class="etiquette">Quiz</span>
+                <h2>Quiz</h2>
+                <p>{{ slide.contenu.question }}</p>
+                <form method="post">
+                    <label for="reponse">Ta réponse</label>
+                    <textarea id="reponse" name="quiz" required>{{ reponse }}</textarea>
+                    <button>Valider</button>
+                </form>
+                {% if score == "correcte" %}
+                    <p class="message">Bravo, tu as compris !</p>
+                {% elif score == "partielle" %}
+                    <p class="message">Il manque un ou plusieurs éléments.</p>
+                {% elif score == "incorrecte" %}
+                    <p class="message">Essaie encore.</p>
+                {% elif score == "a_verifier" %}
+                    <p class="message">Le système n’a pas pu évaluer ta réponse. Essaie de reformuler.</p>
+                {% endif %}
+            {% elif slide.type == "memo" %}
+                <span class="etiquette">Mémo</span>
+                <h2>À retenir</h2>
+                <ul>
+                    {% for point in slide.contenu %}
+                        <li>{{ point }}</li>
+                    {% endfor %}
+                </ul>
+            {% endif %}
+        </div>
+
+        <div class="navigation">
+            {% if numero > 0 %}
+                <a href="{{ url_for('detail_cours', identifiant=identifiant, numero=numero - 1) }}">Précédent</a>
+            {% endif %}
+            {% if numero + 1 < total %}
+                <a href="{{ url_for('detail_cours', identifiant=identifiant, numero=numero + 1) }}">Suivant</a>
+            {% else %}
+                <a href="{{ url_for('cours') }}">Retour aux cours</a>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>

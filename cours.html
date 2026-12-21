@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Les cours</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='static.css') }}">
+</head>
+<body>
+    <h1>Les cours</h1>
+    <div class="liste-cours">
+        {% for un_cours in liste_cours %}
+            <p><a href="{{ un_cours.lien }}">{{ un_cours.titre }}</a></p>
+        {% endfor %}
+    </div>
+    <div class="button">
+        <a href="{{ url_for('accueil') }}">Retour à l'accueil</a>
+    </div>
+</body>
+</html>

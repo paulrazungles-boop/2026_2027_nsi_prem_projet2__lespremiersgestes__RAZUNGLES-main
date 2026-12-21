@@ -1,0 +1,123 @@
+body {
+    background-color: #F4F7FA;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    color: #243447;
+}
+
+h1 {
+    color: white;
+    background-color: #14283F;
+    text-align: center;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+p {
+    color: #243447;
+    text-align: center;
+    font-size: 18px;
+}
+
+button {
+    background-color: #087F8C;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #066571;
+}
+
+.button {
+    text-align: center;
+}
+
+.button a, .navigation a {
+    background-color: #087F8C;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.button a:hover, .navigation a:hover {
+    background-color: #066571;
+}
+
+.liste-cours a {
+    color: #066571;
+}
+
+.page-cours {
+    max-width: 800px;
+    margin: auto;
+}
+
+.page-cours progress {
+    width: 100%;
+    height: 15px;
+}
+
+.slide {
+    background-color: white;
+    border: 1px solid #D3E1E9;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 20px 0;
+    min-height: 180px;
+    box-shadow: 0 4px 10px #D3E1E9;
+}
+
+.sur-titre {
+    color: #087F8C;
+    font-weight: bold;
+}
+
+.progression {
+    text-align: left;
+    font-size: 16px;
+}
+
+.etiquette {
+    background-color: #E2F3F2;
+    color: #066571;
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.slide h2 {
+    color: #14283F;
+}
+
+.slide p {
+    text-align: left;
+    line-height: 1.5;
+}
+
+.slide textarea {
+    display: block;
+    width: 95%;
+    height: 90px;
+    padding: 8px;
+    margin: 10px 0;
+    border: 1px solid #AEBFCB;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.message {
+    background-color: #E2F3F2;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.navigation {
+    text-align: center;
+    margin: 25px 0;
+}
