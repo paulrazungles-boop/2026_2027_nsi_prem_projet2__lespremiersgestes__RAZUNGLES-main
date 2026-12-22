@@ -72,11 +72,18 @@ def detail_cours(identifiant, numero):
     slide = slides[numero]
     score = None
     reponses_choisies = []
+    essais = 0
 
     if request.method == "POST" and slide["type"] == "quiz":
         reponses_choisies = request.form.getlist("reponse")
+        essais = int(request.form.get("essais", "0"))
         bonnes_reponses = slide["contenu"]["bonnes_reponses"]
-        score = evaluer_qcm(reponses_choisies, bonnes_reponses)
+        if essais < 2:
+            score = evaluer_qcm(reponses_choisies, bonnes_reponses)
+            if score != "vide":
+                essais = essais + 1
+        else:
+            score = "termine"
 
     return render_template(
         "detail_cours.html",
@@ -86,7 +93,8 @@ def detail_cours(identifiant, numero):
         total=len(slides),
         identifiant=identifiant,
         score=score,
-        reponses_choisies=reponses_choisies
+        reponses_choisies=reponses_choisies,
+        essais=essais
     )
 
 

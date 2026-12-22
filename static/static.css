@@ -155,3 +155,32 @@ button:hover {
     padding: 16px 16px 16px 36px;
     line-height: 1.5;
 }
+
+.message.correcte {
+    color: #176B3A;
+    background-color: #E5F5EA;
+}
+
+.coche-entouree {
+    display: inline-flex;
+    width: 24px;
+    height: 24px;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #176B3A;
+    border-radius: 50%;
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+.message.partielle {
+    color: #8A5200;
+    background-color: #FFF2D6;
+    border-left: 5px solid #E49A19;
+}
+
+.message.incorrecte {
+    color: #9B2626;
+    background-color: #FCE8E8;
+    border-left: 5px solid #C93434;
+}

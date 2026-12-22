@@ -48,7 +48,8 @@
         ],
         "bonnes_reponses": [
           "Un nouvel accident peut blesser d’autres personnes et compliquer l’intervention."
-        ]
+        ],
+        "indice": "Commence par penser aux dangers autour de la victime."
       },
       {
         "id": "quiz_02",
@@ -62,7 +63,8 @@
         "bonnes_reponses": [
           "Transmettre les faits réellement observés.",
           "Préciser lorsqu’on ne connaît pas la cause."
-        ]
+        ],
+        "indice": "Sépare ce que tu as vu de ce que tu supposes."
       },
       {
         "id": "quiz_03",
@@ -76,7 +78,8 @@
         "bonnes_reponses": [
           "Surveiller permet de repérer une aggravation.",
           "Il faut transmettre les changements aux secours."
-        ]
+        ],
+        "indice": "Demande-toi ce qui pourrait changer pendant l’attente."
       }
     ],
     "references": [
@@ -156,7 +159,8 @@
         ],
         "bonnes_reponses": [
           "Rester à distance, ne pas toucher l’installation et alerter."
-        ]
+        ],
+        "indice": "Pense d’abord au risque électrique pour le sauveteur."
       },
       {
         "id": "quiz_02",
@@ -170,7 +174,8 @@
         "bonnes_reponses": [
           "Signaler le danger depuis un endroit sûr.",
           "Éviter de devenir soi-même une nouvelle victime."
-        ]
+        ],
+        "indice": "Tu dois pouvoir signaler le danger sans entrer dans la zone."
       },
       {
         "id": "quiz_03",
@@ -186,7 +191,8 @@
           "Le danger est immédiat et ne peut pas être maîtrisé.",
           "La victime ne peut pas s’éloigner seule.",
           "Le sauveteur peut agir sans se mettre en danger."
-        ]
+        ],
+        "indice": "Vérifie les conditions de danger, de possibilité de fuite et de sécurité du sauveteur."
       }
     ],
     "references": [
@@ -273,7 +279,8 @@
         ],
         "bonnes_reponses": [
           "Vérifier les consignes actuelles auprès des autorités locales."
-        ]
+        ],
+        "indice": "Une publication partagée n’est pas forcément une consigne officielle récente."
       },
       {
         "id": "quiz_02",
@@ -287,7 +294,8 @@
         "bonnes_reponses": [
           "Les consignes officielles locales.",
           "Le plan de sécurité préparé à l’avance avec ses proches."
-        ]
+        ],
+        "indice": "Compare les consignes officielles avec le plan préparé à l’avance."
       },
       {
         "id": "quiz_03",
@@ -301,7 +309,8 @@
         "bonnes_reponses": [
           "Les risques et les dispositifs d’alerte peuvent varier selon le territoire.",
           "Les autorités locales adaptent les informations aux risques présents."
-        ]
+        ],
+        "indice": "Les dangers et les moyens d’alerte dépendent du territoire."
       }
     ],
     "references": [
@@ -400,7 +409,8 @@
           "Décrire l’état observé et la respiration sans inventer de diagnostic.",
           "Préciser le nombre de victimes.",
           "Fournir un numéro où les secours peuvent rappeler."
-        ]
+        ],
+        "indice": "Imagine les informations dont les secours ont besoin pour trouver et évaluer la victime."
       },
       {
         "id": "quiz_02",
@@ -414,7 +424,8 @@
         "bonnes_reponses": [
           "Transmettre les faits observés, le lieu et l’état de la personne.",
           "Dire clairement quand on ne connaît pas la cause."
-        ]
+        ],
+        "indice": "Décris ce que tu peux observer directement."
       },
       {
         "id": "quiz_03",
@@ -428,7 +439,8 @@
         "bonnes_reponses": [
           "Signaler rapidement l’évolution observée.",
           "Les secours peuvent adapter leurs consignes à ce changement."
-        ]
+        ],
+        "indice": "Une nouvelle information peut modifier la conduite des secours."
       }
     ],
     "references": [
@@ -509,7 +521,8 @@
         "bonnes_reponses": [
           "La victime peut s’aggraver.",
           "Un geste peut perdre son efficacité."
-        ]
+        ],
+        "indice": "Un premier geste ne garantit pas que l’état reste stable."
       },
       {
         "id": "quiz_02",
@@ -525,7 +538,8 @@
           "Limiter les regards inutiles.",
           "Expliquer les gestes à la victime.",
           "Partager seulement les informations nécessaires."
-        ]
+        ],
+        "indice": "Pense à protéger la personne et à limiter la diffusion d’informations."
       },
       {
         "id": "quiz_03",
@@ -539,7 +553,8 @@
         "bonnes_reponses": [
           "Signaler le changement de conscience.",
           "Vérifier la respiration en suivant les consignes des secours."
-        ]
+        ],
+        "indice": "Un changement de comportement mérite d’être signalé et surveillé."
       }
     ],
     "references": [
@@ -627,7 +642,8 @@
         "bonnes_reponses": [
           "L’air passe encore et la toux peut aider à expulser l’objet.",
           "Il faut surveiller une possible aggravation."
-        ]
+        ],
+        "indice": "La capacité à parler et à tousser te renseigne sur le passage de l’air."
       },
       {
         "id": "quiz_02",
@@ -641,7 +657,8 @@
         "bonnes_reponses": [
           "Les gestes doivent être adaptés à l’âge du nourrisson.",
           "Après les claques dans le dos si nécessaire, les compressions adaptées sont thoraciques."
-        ]
+        ],
+        "indice": "Les gestes dépendent de l’âge de la personne."
       },
       {
         "id": "quiz_03",
@@ -655,7 +672,8 @@
         "bonnes_reponses": [
           "Un morceau peut rester coincé malgré l’amélioration.",
           "Les manœuvres peuvent provoquer une lésion à vérifier."
-        ]
+        ],
+        "indice": "Même après une amélioration, pense aux suites possibles des manœuvres."
       }
     ],
     "references": [
@@ -752,7 +770,8 @@
           "Maintenir la compression de la plaie.",
           "Organiser l’alerte.",
           "Surveiller l’état de la personne."
-        ]
+        ],
+        "indice": "La compression doit continuer pendant que l’alerte est organisée."
       },
       {
         "id": "quiz_02",
@@ -766,7 +785,8 @@
         "bonnes_reponses": [
           "Le retrait peut aggraver la lésion ou le saignement.",
           "Laisser l’objet en place et suivre les consignes des secours."
-        ]
+        ],
+        "indice": "Un objet dans la plaie peut participer à limiter le saignement."
       },
       {
         "id": "quiz_03",
@@ -782,7 +802,8 @@
           "Une hémorragie importante touche un membre.",
           "La compression est impossible ou ne contrôle pas le saignement.",
           "Suivre la formation et les consignes des secours."
-        ]
+        ],
+        "indice": "Pense à la gravité, à l’endroit du saignement et à l’efficacité de la compression."
       }
     ],
     "references": [
@@ -878,7 +899,8 @@
         "bonnes_reponses": [
           "La réaction aux sollicitations.",
           "La présence d’une respiration normale."
-        ]
+        ],
+        "indice": "Observe la réaction de la personne et sa respiration."
       },
       {
         "id": "quiz_02",
@@ -892,7 +914,8 @@
         "bonnes_reponses": [
           "La respiration peut devenir anormale.",
           "La respiration peut s’arrêter."
-        ]
+        ],
+        "indice": "Une respiration peut évoluer pendant l’attente."
       },
       {
         "id": "quiz_03",
@@ -906,7 +929,8 @@
         "bonnes_reponses": [
           "Le contexte peut changer les précautions à prendre.",
           "Il peut être important de limiter les mouvements."
-        ]
+        ],
+        "indice": "Le contexte de la chute peut changer les précautions à prendre."
       }
     ],
     "references": [
@@ -1011,7 +1035,8 @@
           "Alerter immédiatement.",
           "Commencer la réanimation.",
           "Faire apporter un défibrillateur."
-        ]
+        ],
+        "indice": "Pense aux gestes à commencer sans attendre et au matériel utile."
       },
       {
         "id": "quiz_02",
@@ -1024,7 +1049,8 @@
         ],
         "bonnes_reponses": [
           "100 à 120 compressions par minute et environ 5 cm, sans dépasser 6 cm."
-        ]
+        ],
+        "indice": "Rappelle-toi le rythme et la profondeur vus dans le cours."
       },
       {
         "id": "quiz_03",
@@ -1038,7 +1064,8 @@
         "bonnes_reponses": [
           "Ne toucher personne pendant l’analyse et le choc.",
           "Reprendre immédiatement les compressions après la décision de l’appareil."
-        ]
+        ],
+        "indice": "Suis les étapes données par l’appareil et reprends les compressions au bon moment."
       }
     ],
     "references": [
@@ -1129,7 +1156,8 @@
           "Alerter rapidement.",
           "Décrire le début, la localisation et les signes associés.",
           "Éviter d’inventer la cause de la douleur."
-        ]
+        ],
+        "indice": "Transmets les caractéristiques de la douleur et les signes associés."
       },
       {
         "id": "quiz_02",
@@ -1143,7 +1171,8 @@
         "bonnes_reponses": [
           "Le traitement d’une autre personne peut être inadapté ou dangereux.",
           "Suivre les consignes médicales et des secours."
-        ]
+        ],
+        "indice": "Un médicament prescrit à quelqu’un d’autre peut ne pas convenir."
       },
       {
         "id": "quiz_03",
@@ -1159,7 +1188,8 @@
           "Surveiller la conscience.",
           "Surveiller la respiration.",
           "Noter les symptômes et les signes d’aggravation."
-        ]
+        ],
+        "indice": "Surveille les signes qui montrent une évolution de l’état."
       }
     ],
     "references": [
@@ -1263,7 +1293,8 @@
           "La profondeur et l’étendue.",
           "La localisation.",
           "La cause, par exemple électrique ou chimique."
-        ]
+        ],
+        "indice": "La douleur n’est pas le seul élément à observer."
       },
       {
         "id": "quiz_02",
@@ -1279,7 +1310,8 @@
           "Écarter le danger si cela peut se faire sans risque.",
           "Refroidir la brûlure à l’eau tempérée.",
           "Alerter rapidement et suivre les consignes."
-        ]
+        ],
+        "indice": "Pense à te mettre en sécurité, refroidir et alerter."
       },
       {
         "id": "quiz_03",
@@ -1293,7 +1325,8 @@
         "bonnes_reponses": [
           "Éviter d’arracher le vêtement collé.",
           "Le retrait peut aggraver la lésion."
-        ]
+        ],
+        "indice": "Le tissu collé peut protéger la peau en dessous."
       }
     ],
     "references": [
@@ -1382,7 +1415,8 @@
         "bonnes_reponses": [
           "Éviter de déplacer la personne inutilement.",
           "Suivre les consignes des secours."
-        ]
+        ],
+        "indice": "Évite de provoquer des mouvements inutiles après une chute."
       },
       {
         "id": "quiz_02",
@@ -1396,7 +1430,8 @@
         "bonnes_reponses": [
           "Une lésion interne peut exister sans déformation visible.",
           "Certaines conséquences peuvent apparaître plus tard."
-        ]
+        ],
+        "indice": "L’apparence extérieure ne montre pas toujours toutes les lésions."
       },
       {
         "id": "quiz_03",
@@ -1410,7 +1445,8 @@
         "bonnes_reponses": [
           "Éviter de remettre le membre en place.",
           "Ne pas demander de mouvements pour tester sa solidité."
-        ]
+        ],
+        "indice": "Ne cherche pas à tester ou corriger la position du membre."
       }
     ],
     "references": [
@@ -1507,7 +1543,8 @@
           "La profondeur de la plaie.",
           "Sa localisation.",
           "L’importance du saignement."
-        ]
+        ],
+        "indice": "Observe la profondeur, l’emplacement et le saignement."
       },
       {
         "id": "quiz_02",
@@ -1523,7 +1560,8 @@
           "Une rougeur qui s’étend.",
           "Une douleur ou une chaleur qui augmente.",
           "Un écoulement ou de la fièvre."
-        ]
+        ],
+        "indice": "Pense aux changements qui apparaissent autour de la plaie avec le temps."
       },
       {
         "id": "quiz_03",
@@ -1539,7 +1577,8 @@
           "Laisser l’objet en place.",
           "Alerter les secours.",
           "Suivre leurs consignes pour limiter le saignement."
-        ]
+        ],
+        "indice": "Ne manipule pas l’objet planté dans la plaie."
       }
     ],
     "references": [

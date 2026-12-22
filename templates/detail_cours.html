@@ -23,41 +23,30 @@
                 <h2>Question</h2>
                 <p>{{ slide.contenu.question }}</p>
                 <p class="consigne-qcm">Coche toutes les réponses qui te semblent justes. Il peut y en avoir plusieurs.</p>
-                <form method="post">
-                    {% for choix in slide.contenu.choix %}
-                        <label class="choix-qcm">
-                            <input type="checkbox" name="reponse" value="{{ choix }}" {% if choix in reponses_choisies %}checked{% endif %}>
-                            <span>{{ choix }}</span>
-                        </label>
-                    {% endfor %}
-                    <button>Valider</button>
-                </form>
+                {% if score != "correcte" and essais < 2 %}
+                    <form method="post" action="#qcm" id="qcm">
+                        <input type="hidden" name="essais" value="{{ essais }}">
+                        {% for choix in slide.contenu.choix %}
+                            <label class="choix-qcm">
+                                <input type="checkbox" name="reponse" value="{{ choix }}" {% if choix in reponses_choisies %}checked{% endif %}>
+                                <span>{{ choix }}</span>
+                            </label>
+                        {% endfor %}
+                        <button>Valider</button>
+                    </form>
+                {% endif %}
 
                 {% if score == "correcte" %}
-                    <p class="message">Bravo, tu as trouvé toutes les bonnes réponses !</p>
-                    <p>{{ slide.contenu.reponse }}</p>
+                    <p class="message correcte"><span class="coche-entouree">✓</span> Bravo, tu as trouvé toutes les bonnes réponses !</p>
                 {% elif score == "partielle" %}
-                    <p class="message">Tu as trouvé une partie des bonnes réponses. Regarde les réponses attendues.</p>
-                    <p>{{ slide.contenu.reponse }}</p>
-                    <ul class="reponses-attendues">
-                        {% for choix in slide.contenu.choix %}
-                            {% if choix in slide.contenu.bonnes_reponses %}
-                                <li>{{ choix }}</li>
-                            {% endif %}
-                        {% endfor %}
-                    </ul>
+                    <p class="message partielle">Indice : {{ slide.contenu.indice }}</p>
                 {% elif score == "incorrecte" %}
-                    <p class="message">Certains choix sont faux. Regarde les réponses attendues et l’explication.</p>
-                    <p>{{ slide.contenu.reponse }}</p>
-                    <ul class="reponses-attendues">
-                        {% for choix in slide.contenu.choix %}
-                            {% if choix in slide.contenu.bonnes_reponses %}
-                                <li>{{ choix }}</li>
-                            {% endif %}
-                        {% endfor %}
-                    </ul>
+                    <p class="message incorrecte">Indice : {{ slide.contenu.indice }}</p>
                 {% elif score == "vide" %}
                     <p class="message">Coche au moins une réponse avant de valider.</p>
+                {% endif %}
+                {% if essais >= 2 and score != "correcte" %}
+                    <p class="message">Tes deux essais sont terminés. Tu pourras revoir cette situation pendant le TP.</p>
                 {% endif %}
             {% elif slide.type == "memo" %}
                 <span class="etiquette">Mémo</span>
