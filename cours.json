@@ -8,28 +8,32 @@
         "titre": "Le rôle du témoin",
         "explication": "Le témoin est souvent la première personne à remarquer un accident. Il contribue à la chaîne des secours en observant la situation, en se protégeant et en demandant de l’aide. Il agit dans la limite de ses compétences et suit les consignes des professionnels.",
         "question": "Pourquoi le premier témoin est-il important avant l’arrivée des secours ?",
-        "reponse": "Il peut repérer l’urgence, éviter un nouvel accident, alerter et apporter une aide adaptée."
+        "reponse": "Il peut repérer l’urgence, éviter un nouvel accident, alerter et apporter une aide adaptée.",
+        "image": "images/cours_chaine_secours/etape_01_le_role_du_temoin.png"
       },
       {
         "id": "etape_02",
         "titre": "Les maillons de la chaîne",
         "explication": "La protection, l’évaluation de la victime, l’alerte et les gestes adaptés se complètent. La surveillance continue pendant l’attente des professionnels. Les actions peuvent se dérouler en parallèle lorsque plusieurs témoins sont présents.",
         "question": "Deux témoins sont disponibles. Comment peuvent-ils se répartir les tâches ?",
-        "reponse": "L’un peut rester auprès de la victime et réaliser les gestes adaptés pendant que l’autre alerte les secours ou apporte un défibrillateur demandé."
+        "reponse": "L’un peut rester auprès de la victime et réaliser les gestes adaptés pendant que l’autre alerte les secours ou apporte un défibrillateur demandé.",
+        "image": "images/cours_chaine_secours/etape_02_les_maillons_de_la_chaine.png"
       },
       {
         "id": "etape_03",
         "titre": "Observer les priorités",
         "explication": "Après avoir vérifié la sécurité, repère les signes qui peuvent menacer immédiatement la vie, notamment un saignement important, une absence de réaction ou une respiration anormale. Une urgence vitale demande une alerte rapide et les gestes adaptés. Les consignes de l’opérateur aident à organiser l’action.",
         "question": "Pourquoi ne pas commencer par une petite blessure visible si la personne ne répond pas ?",
-        "reponse": "L’absence de réaction peut signaler une urgence vitale. Il faut apprécier rapidement la respiration et alerter."
+        "reponse": "L’absence de réaction peut signaler une urgence vitale. Il faut apprécier rapidement la respiration et alerter.",
+        "image": "images/cours_chaine_secours/etape_03_observer_les_priorites.png"
       },
       {
         "id": "etape_04",
         "titre": "Transmettre le relais",
         "explication": "À l’arrivée des professionnels, indique ce que tu as observé, les changements et les actions déjà réalisées. Précise les horaires connus sans les inventer. Continue à aider si les secours te le demandent.",
         "question": "Quelles informations utiles transmettre lors du relais ?",
-        "reponse": "Les circonstances, l’état initial et actuel, les gestes réalisés et les horaires connus."
+        "reponse": "Les circonstances, l’état initial et actuel, les gestes réalisés et les horaires connus.",
+        "image": "images/cours_chaine_secours/etape_04_transmettre_le_relais.png"
       }
     ],
     "objectifs": [
@@ -49,7 +53,8 @@
         "bonnes_reponses": [
           "Un nouvel accident peut blesser d’autres personnes et compliquer l’intervention."
         ],
-        "indice": "Commence par penser aux dangers autour de la victime."
+        "indice": "Commence par penser aux dangers autour de la victime.",
+        "situation": "Tu arrives sur les lieux d’un accident et tu veux aider une personne au sol."
       },
       {
         "id": "quiz_02",
@@ -64,7 +69,8 @@
           "Transmettre les faits réellement observés.",
           "Préciser lorsqu’on ne connaît pas la cause."
         ],
-        "indice": "Sépare ce que tu as vu de ce que tu supposes."
+        "indice": "Sépare ce que tu as vu de ce que tu supposes.",
+        "situation": "Les secours te demandent ce que tu as vu, mais tu n’as pas assisté au début de l’accident."
       },
       {
         "id": "quiz_03",
@@ -79,7 +85,8 @@
           "Surveiller permet de repérer une aggravation.",
           "Il faut transmettre les changements aux secours."
         ],
-        "indice": "Demande-toi ce qui pourrait changer pendant l’attente."
+        "indice": "Demande-toi ce qui pourrait changer pendant l’attente.",
+        "situation": "Tu as donné l’alerte et tu restes auprès de la victime en attendant les secours."
       }
     ],
     "references": [
@@ -119,28 +126,32 @@
         "titre": "Repérer les dangers",
         "explication": "Observe les lieux depuis une position sûre. La circulation, l’électricité, un incendie ou un produit dangereux peuvent menacer le témoin et la victime. Ne t’approche pas si tu risques d’être touché à ton tour.",
         "question": "Quels dangers supplémentaires peux-tu rechercher près d’un accident de la route ?",
-        "reponse": "La circulation, un véhicule instable, un incendie ou d’autres dangers visibles depuis un endroit sûr."
+        "reponse": "La circulation, un véhicule instable, un incendie ou d’autres dangers visibles depuis un endroit sûr.",
+        "image": "images/cours_protection/etape_01_reperer_les_dangers.png"
       },
       {
         "id": "etape_02",
         "titre": "Supprimer ou écarter un danger",
         "explication": "Un danger ne doit être supprimé ou écarté que si cela peut se faire sans risque. Si ce n’est pas possible, éloigne-toi et alerte les services compétents. La priorité est d’éviter un suraccident.",
         "question": "Un danger persiste et tu ne peux pas le maîtriser sans risque. Que fais-tu ?",
-        "reponse": "Je reste à distance, j’avertis les autres si possible et j’alerte les secours."
+        "reponse": "Je reste à distance, j’avertis les autres si possible et j’alerte les secours.",
+        "image": "images/cours_protection/etape_02_supprimer_ou_ecarter_un_danger.png"
       },
       {
         "id": "etape_03",
         "titre": "Délimiter la zone",
         "explication": "Lorsque c’est possible sans s’exposer, signale la zone dangereuse et demande à des témoins d’empêcher les personnes de s’en approcher. La protection doit rester visible et être adaptée aux lieux. Ne te place pas toi-même dans une zone dangereuse.",
         "question": "Pourquoi avertir aussi les personnes qui arrivent après l’accident ?",
-        "reponse": "Elles peuvent ignorer le danger et devenir de nouvelles victimes."
+        "reponse": "Elles peuvent ignorer le danger et devenir de nouvelles victimes.",
+        "image": "images/cours_protection/etape_03_delimiter_la_zone.png"
       },
       {
         "id": "etape_04",
         "titre": "Dégagement d’urgence",
         "explication": "Déplacer une victime est exceptionnel. Un dégagement d’urgence peut être envisagé face à un danger réel, immédiat et impossible à contrôler, si la victime ne peut pas s’éloigner et si l’accès est sûr. Sinon, évite de la déplacer et suis les consignes des secours.",
         "question": "Pourquoi le dégagement d’urgence reste-t-il exceptionnel ?",
-        "reponse": "Déplacer une victime peut aggraver une lésion. Il se justifie face à un danger immédiat si le dégagement peut être réalisé sans se mettre en danger."
+        "reponse": "Déplacer une victime peut aggraver une lésion. Il se justifie face à un danger immédiat si le dégagement peut être réalisé sans se mettre en danger.",
+        "image": "images/cours_protection/etape_04_degagement_d_urgence.png"
       }
     ],
     "objectifs": [
@@ -175,7 +186,8 @@
           "Signaler le danger depuis un endroit sûr.",
           "Éviter de devenir soi-même une nouvelle victime."
         ],
-        "indice": "Tu dois pouvoir signaler le danger sans entrer dans la zone."
+        "indice": "Tu dois pouvoir signaler le danger sans entrer dans la zone.",
+        "situation": "Tu repères une zone dangereuse et des passants se dirigent vers elle."
       },
       {
         "id": "quiz_03",
@@ -192,7 +204,8 @@
           "La victime ne peut pas s’éloigner seule.",
           "Le sauveteur peut agir sans se mettre en danger."
         ],
-        "indice": "Vérifie les conditions de danger, de possibilité de fuite et de sécurité du sauveteur."
+        "indice": "Vérifie les conditions de danger, de possibilité de fuite et de sécurité du sauveteur.",
+        "situation": "Une victime se trouve près d’un danger qui pourrait empirer. Tu réfléchis à la déplacer."
       }
     ],
     "references": [
@@ -232,35 +245,40 @@
         "titre": "Comprendre une alerte collective",
         "explication": "Une alerte aux populations avertit d’un danger grave ou imminent dans une zone. Selon le territoire, elle peut passer par des sirènes, des messages officiels, la radio ou d’autres moyens. Un essai de sirène et une véritable alerte peuvent avoir des caractéristiques différentes.",
         "question": "Pourquoi ne pas déduire la nature du danger du seul bruit d’une sirène ?",
-        "reponse": "Le signal peut correspondre à différentes situations ou à un essai. Les autorités précisent le danger et les consignes."
+        "reponse": "Le signal peut correspondre à différentes situations ou à un essai. Les autorités précisent le danger et les consignes.",
+        "image": "images/cours_alerte_population/etape_01_comprendre_une_alerte_collective.png"
       },
       {
         "id": "etape_02",
         "titre": "Chercher une information fiable",
         "explication": "Mets-toi en sécurité et consulte les canaux officiels locaux, comme ceux de la sécurité civile et les médias indiqués par les autorités. Vérifie la zone concernée et l’heure du message. Évite de diffuser une rumeur non vérifiée.",
         "question": "Un message ancien circule pendant une alerte. Que faut-il vérifier ?",
-        "reponse": "Sa date, sa source et la zone concernée, puis les consignes officielles actuelles."
+        "reponse": "Sa date, sa source et la zone concernée, puis les consignes officielles actuelles.",
+        "image": "images/cours_alerte_population/etape_02_chercher_une_information_fiable.png"
       },
       {
         "id": "etape_03",
         "titre": "Se mettre à l’abri",
         "explication": "Si les autorités demandent une mise à l’abri, suis leurs indications concernant le lieu et les ouvertures. Les consignes peuvent demander de fermer portes et fenêtres ou d’arrêter une ventilation. Les mesures dépendent du risque et ne sont pas identiques pour toutes les alertes.",
         "question": "Pourquoi ne faut-il pas appliquer automatiquement les mêmes consignes à chaque alerte ?",
-        "reponse": "Les risques diffèrent. Une mise à l’abri ou une évacuation peut être demandée selon la situation."
+        "reponse": "Les risques diffèrent. Une mise à l’abri ou une évacuation peut être demandée selon la situation.",
+        "image": "images/cours_alerte_population/etape_03_se_mettre_a_l_abri.png"
       },
       {
         "id": "etape_04",
         "titre": "Évacuer selon les consignes",
         "explication": "Si une évacuation est demandée, utilise les itinéraires et points de rassemblement indiqués par les autorités. Emporte le nécessaire prévu dans ton kit d’urgence si cela ne retarde pas le départ. En Nouvelle-Calédonie, les consignes peuvent notamment varier selon le risque de tsunami, de cyclone ou d’inondation.",
         "question": "Que faire si une alerte demande de rejoindre une zone refuge ?",
-        "reponse": "Suivre rapidement les consignes locales et les itinéraires indiqués, sans retourner chercher des affaires."
+        "reponse": "Suivre rapidement les consignes locales et les itinéraires indiqués, sans retourner chercher des affaires.",
+        "image": "images/cours_alerte_population/etape_04_evacuer_selon_les_consignes.png"
       },
       {
         "id": "etape_05",
         "titre": "Se préparer et attendre la fin d’alerte",
         "explication": "Avant une crise, repère les risques de ton lieu de vie et prépare avec tes proches les moyens de communication utiles. Pendant l’alerte, évite les appels non urgents qui peuvent encombrer les réseaux. Attends les informations officielles avant de reprendre tes activités.",
         "question": "Pourquoi préparer un plan familial avant une alerte ?",
-        "reponse": "Pour savoir comment se mettre en sécurité et communiquer sans improviser dans l’urgence."
+        "reponse": "Pour savoir comment se mettre en sécurité et communiquer sans improviser dans l’urgence.",
+        "image": "images/cours_alerte_population/etape_05_se_preparer_et_attendre_la_fin_d_alerte.png"
       }
     ],
     "objectifs": [
@@ -310,7 +328,8 @@
           "Les risques et les dispositifs d’alerte peuvent varier selon le territoire.",
           "Les autorités locales adaptent les informations aux risques présents."
         ],
-        "indice": "Les dangers et les moyens d’alerte dépendent du territoire."
+        "indice": "Les dangers et les moyens d’alerte dépendent du territoire.",
+        "situation": "Tu compares une consigne reçue en Nouvelle-Calédonie avec une information trouvée sur un site métropolitain."
       }
     ],
     "references": [
@@ -350,42 +369,48 @@
         "titre": "Choisir le service adapté",
         "explication": "En France, le 15 correspond à l’urgence médicale et le 18 aux sapeurs-pompiers. Le 112 est le numéro d’urgence européen. En Nouvelle-Calédonie, le 15 et le 18 figurent dans les références locales, et les consignes territoriales doivent être vérifiées. En cas d’urgence, l’opérateur peut orienter l’appel.",
         "question": "Quel numéro correspond à l’urgence médicale dans le livret local ?",
-        "reponse": "Le 15, pour le SAMU."
+        "reponse": "Le 15, pour le SAMU.",
+        "image": "images/cours_alerter/etape_01_choisir_le_service_adapte.png"
       },
       {
         "id": "etape_02",
         "titre": "Connaître les autres moyens d’alerte",
         "explication": "En France, le 114 est accessible notamment par SMS, application ou site pour les personnes sourdes, malentendantes, sourdaveugles ou aphasiques, ainsi que dans certaines situations où parler est impossible. Vérifie auprès des autorités les dispositifs disponibles sur ton territoire. Une borne d’appel peut aussi permettre de joindre les secours.",
         "question": "Pourquoi connaître un moyen d’alerte accessible sans parler ?",
-        "reponse": "Il permet à une personne qui ne peut pas téléphoner oralement de contacter les secours selon le dispositif disponible."
+        "reponse": "Il permet à une personne qui ne peut pas téléphoner oralement de contacter les secours selon le dispositif disponible.",
+        "image": "images/cours_alerter/etape_02_connaitre_les_autres_moyens_d_alerte.png"
       },
       {
         "id": "etape_03",
         "titre": "Localiser l’événement",
         "explication": "Donne l’adresse exacte ou les coordonnées disponibles, puis des repères utiles. Dans un établissement, précise le bâtiment, l’étage et l’entrée. Si possible, demande à une personne de guider les secours depuis un point accessible sans danger.",
         "question": "Quelles précisions ajouter au nom d’un lycée pour guider les secours ?",
-        "reponse": "L’adresse, le bâtiment, l’étage, l’entrée et un point de rendez-vous utile."
+        "reponse": "L’adresse, le bâtiment, l’étage, l’entrée et un point de rendez-vous utile.",
+        "image": "images/cours_alerter/etape_03_localiser_l_evenement.png"
       },
       {
         "id": "etape_04",
         "titre": "Décrire sans inventer",
         "explication": "Explique ce qui s’est produit, combien de personnes sont concernées et ce que tu observes de leur état. Mentionne les dangers persistants et les gestes déjà réalisés. Donne ton numéro de rappel et distingue les faits des suppositions.",
         "question": "Que dire si tu ignores la cause d’un malaise ?",
-        "reponse": "Décrire les signes observés et préciser que la cause est inconnue."
+        "reponse": "Décrire les signes observés et préciser que la cause est inconnue.",
+        "image": "images/cours_alerter/etape_04_decrire_sans_inventer.png"
       },
       {
         "id": "etape_05",
         "titre": "Organiser l’appel",
         "explication": "Si un témoin appelle à ta place, désigne-le clairement et donne-lui les informations nécessaires. Vérifie que l’alerte a bien été transmise. Si tu es seul et disposes d’un téléphone, le haut-parleur peut permettre de suivre les consignes tout en aidant la victime.",
         "question": "Comment vérifier qu’un témoin a bien donné l’alerte ?",
-        "reponse": "Lui demander confirmation et vérifier que les informations utiles ont été transmises."
+        "reponse": "Lui demander confirmation et vérifier que les informations utiles ont été transmises.",
+        "image": "images/cours_alerter/etape_05_organiser_l_appel.png"
       },
       {
         "id": "etape_06",
         "titre": "Rester en ligne",
         "explication": "Réponds aux questions de l’opérateur, écoute ses consignes et ne raccroche que lorsqu’il te le demande. Signale toute évolution de l’état de la victime. Une information nouvelle peut modifier les conseils ou les moyens envoyés.",
         "question": "Pourquoi attendre l’autorisation de raccrocher ?",
-        "reponse": "L’opérateur peut encore demander des précisions ou guider les gestes."
+        "reponse": "L’opérateur peut encore demander des précisions ou guider les gestes.",
+        "image": "images/cours_alerter/etape_06_rester_en_ligne.png"
       }
     ],
     "objectifs": [
@@ -425,7 +450,8 @@
           "Transmettre les faits observés, le lieu et l’état de la personne.",
           "Dire clairement quand on ne connaît pas la cause."
         ],
-        "indice": "Décris ce que tu peux observer directement."
+        "indice": "Décris ce que tu peux observer directement.",
+        "situation": "Pendant l’appel, tu connais l’état de la personne, mais pas la cause de son malaise."
       },
       {
         "id": "quiz_03",
@@ -440,7 +466,8 @@
           "Signaler rapidement l’évolution observée.",
           "Les secours peuvent adapter leurs consignes à ce changement."
         ],
-        "indice": "Une nouvelle information peut modifier la conduite des secours."
+        "indice": "Une nouvelle information peut modifier la conduite des secours.",
+        "situation": "Après le premier appel, un changement survient alors que tu es encore auprès de la victime."
       }
     ],
     "references": [
@@ -480,28 +507,32 @@
         "titre": "Entrer en relation",
         "explication": "Présente-toi si possible et explique ton intention d’aider. Parle d’une voix calme, écoute la personne et respecte son intimité. Évite de promettre une guérison ou un délai d’arrivée que tu ne connais pas.",
         "question": "Comment rassurer sans faire de promesse incertaine ?",
-        "reponse": "Expliquer les actions en cours, écouter et dire que les secours ont été alertés si c’est le cas."
+        "reponse": "Expliquer les actions en cours, écouter et dire que les secours ont été alertés si c’est le cas.",
+        "image": "images/cours_surveillance/etape_01_entrer_en_relation.png"
       },
       {
         "id": "etape_02",
         "titre": "Protéger des conditions",
         "explication": "Protège la personne du froid, de la chaleur et des intempéries selon la situation. Évite les déplacements inutiles et respecte une position adaptée à son état. Ne lui donne pas automatiquement à boire ou à manger.",
         "question": "Pourquoi couvrir une personne blessée lorsqu’il fait froid ?",
-        "reponse": "Pour limiter son refroidissement tout en continuant à surveiller son état."
+        "reponse": "Pour limiter son refroidissement tout en continuant à surveiller son état.",
+        "image": "images/cours_surveillance/etape_02_proteger_des_conditions.png"
       },
       {
         "id": "etape_03",
         "titre": "Surveiller l’état",
         "explication": "Observe régulièrement si la personne répond, respire normalement et présente de nouveaux symptômes. Vérifie l’efficacité des gestes déjà réalisés. La surveillance se poursuit jusqu’au relais des professionnels.",
         "question": "Quels changements faut-il signaler ?",
-        "reponse": "Une modification de la conscience, de la respiration, du saignement ou de la douleur."
+        "reponse": "Une modification de la conscience, de la respiration, du saignement ou de la douleur.",
+        "image": "images/cours_surveillance/etape_03_surveiller_l_etat.png"
       },
       {
         "id": "etape_04",
         "titre": "Réagir à une aggravation",
         "explication": "Si l’état change, préviens immédiatement les secours et applique les consignes adaptées. Une absence de réaction ou une respiration anormale demande une nouvelle évaluation urgente. Ne laisse pas la personne seule si tu peux rester en sécurité.",
         "question": "La victime ne répond plus alors qu’elle parlait auparavant. Que faut-il faire ?",
-        "reponse": "Réévaluer rapidement sa respiration, prévenir les secours et suivre les gestes adaptés à son état."
+        "reponse": "Réévaluer rapidement sa respiration, prévenir les secours et suivre les gestes adaptés à son état.",
+        "image": "images/cours_surveillance/etape_04_reagir_a_une_aggravation.png"
       }
     ],
     "objectifs": [
@@ -522,7 +553,8 @@
           "La victime peut s’aggraver.",
           "Un geste peut perdre son efficacité."
         ],
-        "indice": "Un premier geste ne garantit pas que l’état reste stable."
+        "indice": "Un premier geste ne garantit pas que l’état reste stable.",
+        "situation": "Tu as réalisé un premier geste et tu attends les secours avec la personne."
       },
       {
         "id": "quiz_02",
@@ -539,7 +571,8 @@
           "Expliquer les gestes à la victime.",
           "Partager seulement les informations nécessaires."
         ],
-        "indice": "Pense à protéger la personne et à limiter la diffusion d’informations."
+        "indice": "Pense à protéger la personne et à limiter la diffusion d’informations.",
+        "situation": "Tu aides une victime dans un lieu fréquenté où plusieurs personnes regardent."
       },
       {
         "id": "quiz_03",
@@ -594,35 +627,40 @@
         "titre": "Reconnaître l’obstruction",
         "explication": "Un aliment ou un objet peut empêcher l’air de circuler. Demande à la personne si elle s’étouffe et observe si elle peut parler, tousser ou respirer. Une toux efficace et une impossibilité de parler ne conduisent pas aux mêmes gestes.",
         "question": "Quels signes permettent de différencier une toux efficace d’une obstruction grave ?",
-        "reponse": "Une personne qui parle ou tousse efficacement laisse passer de l’air. L’impossibilité de parler, tousser efficacement ou respirer évoque une obstruction grave."
+        "reponse": "Une personne qui parle ou tousse efficacement laisse passer de l’air. L’impossibilité de parler, tousser efficacement ou respirer évoque une obstruction grave.",
+        "image": "images/cours_obstruction/etape_01_reconnaitre_l_obstruction.png"
       },
       {
         "id": "etape_02",
         "titre": "Toux encore efficace",
         "explication": "Encourage la personne à continuer de tousser et surveille-la. N’effectue pas de claques dans le dos tant que la toux est efficace. Demande un avis médical et reste attentif à une aggravation.",
         "question": "Pourquoi encourager la toux plutôt que donner des claques dans le dos si elle est efficace ?",
-        "reponse": "La toux peut expulser l’objet. Les manœuvres de désobstruction sont réservées à une obstruction grave."
+        "reponse": "La toux peut expulser l’objet. Les manœuvres de désobstruction sont réservées à une obstruction grave.",
+        "image": "images/cours_obstruction/etape_02_toux_encore_efficace.png"
       },
       {
         "id": "etape_03",
         "titre": "Obstruction grave chez l’adulte ou l’enfant",
         "explication": "Si la personne ne peut plus parler, tousser efficacement ou respirer, fais alerter immédiatement. Penche-la vers l’avant et donne de une à cinq claques vigoureuses entre les omoplates avec le talon de la main, en vérifiant après chacune si l’obstruction est levée. Si elles échouent, chez l’adulte ou l’enfant lorsque cette technique est adaptée, place-toi derrière, entoure l’abdomen et effectue de une à cinq compressions vers l’arrière et le haut, au-dessus du nombril. Alterne les séries selon la formation et arrête dès la reprise d’une toux efficace ou de la respiration.",
         "question": "Après une claque, la personne recommence à tousser efficacement. Faut-il poursuivre les compressions ?",
-        "reponse": "Non. Arrêter les manœuvres, encourager la toux et surveiller la personne."
+        "reponse": "Non. Arrêter les manœuvres, encourager la toux et surveiller la personne.",
+        "image": "images/cours_obstruction/etape_03_obstruction_grave_chez_l_adulte_ou_l_enfant.png"
       },
       {
         "id": "etape_04",
         "titre": "Adapter les gestes",
         "explication": "Les compressions abdominales ne conviennent pas au nourrisson. Maintiens sa tête et place-le face vers le bas sur l’avant-bras, tête plus basse que le thorax, pour les claques dans le dos. Si elles échouent, retourne-le en soutenant sa tête et réalise des compressions thoraciques adaptées. Des compressions thoraciques remplacent aussi les abdominales dans certaines situations, notamment lorsque l’abdomen ne peut pas être encerclé. Fais vérifier les gestes sur mannequin par un formateur.",
         "question": "Pourquoi ne pas appliquer automatiquement les compressions abdominales à un nourrisson ?",
-        "reponse": "La technique dépend de l’âge et de la morphologie. Chez le nourrisson, on utilise des compressions thoraciques si les claques sont inefficaces."
+        "reponse": "La technique dépend de l’âge et de la morphologie. Chez le nourrisson, on utilise des compressions thoraciques si les claques sont inefficaces.",
+        "image": "images/cours_obstruction/etape_04_adapter_les_gestes.png"
       },
       {
         "id": "etape_05",
         "titre": "Perte de connaissance et suivi",
         "explication": "Si la personne perd connaissance, accompagne-la au sol sans danger, fais alerter et commence la réanimation selon les consignes des secours. Ne cherche pas à retirer à l’aveugle un objet dans la bouche. Même après une désobstruction réussie, un avis médical peut être nécessaire, notamment après des compressions.",
         "question": "La personne ne répond plus après un étouffement. Quelle conduite générale adopter ?",
-        "reponse": "L’accompagner au sol, alerter immédiatement et commencer la réanimation guidée par les secours."
+        "reponse": "L’accompagner au sol, alerter immédiatement et commencer la réanimation guidée par les secours.",
+        "image": "images/cours_obstruction/etape_05_perte_de_connaissance_et_suivi.png"
       }
     ],
     "objectifs": [
@@ -658,7 +696,8 @@
           "Les gestes doivent être adaptés à l’âge du nourrisson.",
           "Après les claques dans le dos si nécessaire, les compressions adaptées sont thoraciques."
         ],
-        "indice": "Les gestes dépendent de l’âge de la personne."
+        "indice": "Les gestes dépendent de l’âge de la personne.",
+        "situation": "Tu es en formation et tu dois adapter les gestes à l’âge de la personne concernée."
       },
       {
         "id": "quiz_03",
@@ -673,7 +712,8 @@
           "Un morceau peut rester coincé malgré l’amélioration.",
           "Les manœuvres peuvent provoquer une lésion à vérifier."
         ],
-        "indice": "Même après une amélioration, pense aux suites possibles des manœuvres."
+        "indice": "Même après une amélioration, pense aux suites possibles des manœuvres.",
+        "situation": "Une obstruction semble résolue après des gestes de désobstruction."
       }
     ],
     "references": [
@@ -713,42 +753,48 @@
         "titre": "Identifier l’hémorragie",
         "explication": "Un saignement abondant qui ne s’arrête pas spontanément peut entraîner une détresse grave. Un vêtement peut masquer la quantité de sang perdue. Observe rapidement sans perdre de temps à chercher un diagnostic.",
         "question": "Pourquoi un saignement peut-il être sous-estimé ?",
-        "reponse": "Un vêtement absorbant ou la position de la personne peut cacher une partie du sang."
+        "reponse": "Un vêtement absorbant ou la position de la personne peut cacher une partie du sang.",
+        "image": "images/cours_hemorragie/etape_01_identifier_l_hemorragie.png"
       },
       {
         "id": "etape_02",
         "titre": "Comprimer la plaie",
         "explication": "Demande si possible à la personne de comprimer elle-même la plaie. Sinon, exerce une pression directe ferme et continue sur la zone qui saigne si elle est accessible et sans objet enfoncé. Utilise une protection disponible sans retarder le geste. Fais alerter les secours rapidement.",
         "question": "Pourquoi éviter de relâcher régulièrement la pression pour regarder ?",
-        "reponse": "La compression doit rester continue pour contrôler le saignement."
+        "reponse": "La compression doit rester continue pour contrôler le saignement.",
+        "image": "images/cours_hemorragie/etape_02_comprimer_la_plaie.png"
       },
       {
         "id": "etape_03",
         "titre": "Maintenir et alerter",
         "explication": "Maintiens la compression jusqu’au relais. Si la personne ne peut pas comprimer elle-même et qu’un pansement compressif est adapté à la localisation, sa mise en place peut libérer les mains après contrôle du saignement. Suis les consignes des secours si le saignement continue.",
         "question": "À quelles conditions un pansement compressif peut-il remplacer la main ?",
-        "reponse": "Lorsque le saignement est contrôlé et que la localisation permet ce type de pansement, selon la formation et les consignes."
+        "reponse": "Lorsque le saignement est contrôlé et que la localisation permet ce type de pansement, selon la formation et les consignes.",
+        "image": "images/cours_hemorragie/etape_03_maintenir_et_alerter.png"
       },
       {
         "id": "etape_04",
         "titre": "Garrot et situations particulières",
         "explication": "Pour une hémorragie d’un membre que la compression ne peut pas arrêter ou ne peut pas atteindre, un garrot adapté peut être nécessaire. Selon la technique enseignée, il se place entre la plaie et la racine du membre, jamais sur une articulation, et se serre jusqu’à l’arrêt du saignement. Note l’heure, ne le desserre pas et transmets l’information aux professionnels. Sa pose doit être travaillée avec un formateur.",
         "question": "Pourquoi noter l’heure de pose d’un garrot et ne pas le desserrer soi-même ?",
-        "reponse": "L’heure aide les professionnels à prendre le relais. Le desserrer peut provoquer une reprise du saignement."
+        "reponse": "L’heure aide les professionnels à prendre le relais. Le desserrer peut provoquer une reprise du saignement.",
+        "image": "images/cours_hemorragie/etape_04_garrot_et_situations_particulieres.png"
       },
       {
         "id": "etape_05",
         "titre": "Surveiller et transmettre",
         "explication": "Protège la personne du froid et surveille sa conscience et sa respiration. Une pâleur, des sueurs ou une somnolence peuvent signaler une aggravation. Si un objet est enfoncé, ne le retire pas et suis les consignes pour contrôler le saignement sans appuyer sur l’objet.",
         "question": "Quels changements faut-il signaler pendant l’attente ?",
-        "reponse": "Une reprise du saignement, une pâleur importante, des sueurs, une modification de la conscience ou de la respiration."
+        "reponse": "Une reprise du saignement, une pâleur importante, des sueurs, une modification de la conscience ou de la respiration.",
+        "image": "images/cours_hemorragie/etape_05_surveiller_et_transmettre.png"
       },
       {
         "id": "etape_06",
         "titre": "Saignements particuliers",
         "explication": "Un saignement de nez simple se gère généralement assis, tête penchée vers l’avant, en comprimant les narines pendant dix minutes. Demande un avis si le saignement persiste, revient ou suit un choc. Du sang vomi ou craché, ou un saignement inhabituel par un autre orifice, nécessite un avis urgent.",
         "question": "Pourquoi ne pas pencher la tête en arrière lors d’un saignement de nez ?",
-        "reponse": "Le sang peut couler vers la gorge. La tête penchée en avant permet de le laisser s’écouler."
+        "reponse": "Le sang peut couler vers la gorge. La tête penchée en avant permet de le laisser s’écouler.",
+        "image": "images/cours_hemorragie/etape_06_saignements_particuliers.png"
       }
     ],
     "objectifs": [
@@ -803,7 +849,8 @@
           "La compression est impossible ou ne contrôle pas le saignement.",
           "Suivre la formation et les consignes des secours."
         ],
-        "indice": "Pense à la gravité, à l’endroit du saignement et à l’efficacité de la compression."
+        "indice": "Pense à la gravité, à l’endroit du saignement et à l’efficacité de la compression.",
+        "situation": "Tu suis ta formation et tu réfléchis à la conduite à tenir face à un saignement important au bras."
       }
     ],
     "references": [
@@ -844,42 +891,48 @@
         "titre": "Vérifier la réaction",
         "explication": "Parle à la personne et demande-lui d’effectuer une action simple, comme serrer ta main. Si elle ne répond pas et ne réagit pas, demande de l’aide. Une perte de connaissance peut avoir une cause médicale ou traumatique.",
         "question": "Pourquoi ne suffit-il pas de constater que les yeux sont fermés ?",
-        "reponse": "Il faut vérifier la réponse aux sollicitations et la respiration pour distinguer les situations."
+        "reponse": "Il faut vérifier la réponse aux sollicitations et la respiration pour distinguer les situations.",
+        "image": "images/cours_perte_connaissance/etape_01_verifier_la_reaction.png"
       },
       {
         "id": "etape_02",
         "titre": "Vérifier la respiration",
         "explication": "Si la personne ne réagit pas, libère les voies aériennes selon le geste appris en formation. Observe les mouvements de la poitrine, écoute et recherche un souffle pendant au plus dix secondes. Une respiration irrégulière ou agonique n’est pas normale.",
         "question": "Combien de temps au maximum consacrer à la recherche de respiration ?",
-        "reponse": "Dix secondes au maximum."
+        "reponse": "Dix secondes au maximum.",
+        "image": "images/cours_perte_connaissance/etape_02_verifier_la_respiration.png"
       },
       {
         "id": "etape_03",
         "titre": "Respiration normale sans traumatisme apparent",
         "explication": "Si la personne ne répond pas mais respire normalement après un événement non traumatique, fais alerter et place-la en position latérale de sécurité selon le geste appris. Cette position aide à maintenir les voies aériennes libres. Surveille continuellement la respiration.",
         "question": "Quel est l’objectif de la position latérale de sécurité ?",
-        "reponse": "Maintenir les voies aériennes libres et permettre l’écoulement des liquides vers l’extérieur."
+        "reponse": "Maintenir les voies aériennes libres et permettre l’écoulement des liquides vers l’extérieur.",
+        "image": "images/cours_perte_connaissance/etape_03_respiration_normale_sans_traumatisme_apparent.png"
       },
       {
         "id": "etape_04",
         "titre": "Comprendre la position latérale",
         "explication": "Pour une personne qui respire normalement après un événement non traumatique, prépare la position latérale de sécurité. Retire les lunettes si nécessaire. Place le bras proche à angle droit, coude plié, paume vers le haut. Amène le dos de l’autre main contre la joue du côté proche et maintiens-la. Plie le genou opposé, puis fais pivoter doucement la personne vers toi en soutenant sa tête. Stabilise la jambe du dessus, garde les voies aériennes libres et surveille la respiration. Apprends le geste avec un formateur.",
         "question": "Quels sont les deux objectifs de la position latérale de sécurité ?",
-        "reponse": "Maintenir les voies aériennes libres et permettre la surveillance de la respiration."
+        "reponse": "Maintenir les voies aériennes libres et permettre la surveillance de la respiration.",
+        "image": "images/cours_perte_connaissance/etape_04_comprendre_la_position_laterale.png"
       },
       {
         "id": "etape_05",
         "titre": "Contexte traumatique",
         "explication": "Si une chute ou un choc peut être en cause, évite les mouvements inutiles de la tête, du cou et du tronc. Alerte et suis les consignes de l’opérateur pour la position. Si la personne vomit ou régurgite, la protection des voies aériennes reste prioritaire et un retournement adapté peut être nécessaire.",
         "question": "Pourquoi signaler une chute lors de l’appel ?",
-        "reponse": "Elle peut indiquer un traumatisme et modifier les précautions de positionnement."
+        "reponse": "Elle peut indiquer un traumatisme et modifier les précautions de positionnement.",
+        "image": "images/cours_perte_connaissance/etape_05_contexte_traumatique.png"
       },
       {
         "id": "etape_06",
         "titre": "Respiration anormale",
         "explication": "Si la personne ne respire pas normalement, fais alerter immédiatement et commence la réanimation cardiopulmonaire. Demande un défibrillateur si possible. Si la respiration change pendant la surveillance, préviens aussitôt les secours.",
         "question": "Une personne en PLS cesse de respirer normalement. Que change cette observation ?",
-        "reponse": "Il faut la remettre sur le dos, alerter de nouveau et commencer la réanimation selon les consignes des secours."
+        "reponse": "Il faut la remettre sur le dos, alerter de nouveau et commencer la réanimation selon les consignes des secours.",
+        "image": "images/cours_perte_connaissance/etape_06_respiration_anormale.png"
       }
     ],
     "objectifs": [
@@ -900,7 +953,8 @@
           "La réaction aux sollicitations.",
           "La présence d’une respiration normale."
         ],
-        "indice": "Observe la réaction de la personne et sa respiration."
+        "indice": "Observe la réaction de la personne et sa respiration.",
+        "situation": "Une personne ne répond pas lorsque tu lui parles."
       },
       {
         "id": "quiz_02",
@@ -915,7 +969,8 @@
           "La respiration peut devenir anormale.",
           "La respiration peut s’arrêter."
         ],
-        "indice": "Une respiration peut évoluer pendant l’attente."
+        "indice": "Une respiration peut évoluer pendant l’attente.",
+        "situation": "Une personne est inconsciente, mais respire normalement. Tu restes auprès d’elle en attendant les secours."
       },
       {
         "id": "quiz_03",
@@ -930,7 +985,8 @@
           "Le contexte peut changer les précautions à prendre.",
           "Il peut être important de limiter les mouvements."
         ],
-        "indice": "Le contexte de la chute peut changer les précautions à prendre."
+        "indice": "Le contexte de la chute peut changer les précautions à prendre.",
+        "situation": "Une personne a perdu connaissance après une chute et tu appelles les secours."
       }
     ],
     "references": [
@@ -971,49 +1027,56 @@
         "titre": "Reconnaître l’arrêt cardiaque",
         "explication": "Une personne qui ne répond pas et ne respire pas normalement doit être considérée en arrêt cardiaque. Des gasps, respirations rares ou bruyantes, ne sont pas une respiration normale. N’attends pas de trouver un pouls pour alerter et agir.",
         "question": "Pourquoi des gasps ne doivent-ils pas retarder la réanimation ?",
-        "reponse": "Ils peuvent survenir lors d’un arrêt cardiaque et ne permettent pas une respiration efficace."
+        "reponse": "Ils peuvent survenir lors d’un arrêt cardiaque et ne permettent pas une respiration efficace.",
+        "image": "images/cours_arret_cardiaque/etape_01_reconnaitre_l_arret_cardiaque.png"
       },
       {
         "id": "etape_02",
         "titre": "Alerter et commencer",
         "explication": "Fais alerter immédiatement les secours et demande un défibrillateur. Si tu es seul avec un téléphone, utilise le haut-parleur pour recevoir les consignes tout en commençant la réanimation. Place la victime sur le dos sur une surface ferme si possible sans retarder les compressions.",
         "question": "Comment organiser l’appel si un seul témoin est présent ?",
-        "reponse": "Appeler en haut-parleur si possible et commencer immédiatement la réanimation guidée par l’opérateur."
+        "reponse": "Appeler en haut-parleur si possible et commencer immédiatement la réanimation guidée par l’opérateur.",
+        "image": "images/cours_arret_cardiaque/etape_02_alerter_et_commencer.png"
       },
       {
         "id": "etape_03",
         "titre": "Compressions chez l’adulte",
         "explication": "Chez l’adulte, place le talon d’une main au centre de la poitrine sur la moitié inférieure du sternum, l’autre main par-dessus. Bras tendus, comprime verticalement à 100 à 120 fois par minute, sur environ 5 cm sans dépasser 6 cm. Laisse la poitrine reprendre sa forme entre les compressions et limite les interruptions. Entraîne-toi sur un mannequin avec un formateur.",
         "question": "Pourquoi laisser la poitrine reprendre sa forme ?",
-        "reponse": "Cela favorise le remplissage du cœur entre les compressions."
+        "reponse": "Cela favorise le remplissage du cœur entre les compressions.",
+        "image": "images/cours_arret_cardiaque/etape_03_compressions_chez_l_adulte.png"
       },
       {
         "id": "etape_04",
         "titre": "Insufflations et cycles",
         "explication": "Pour l’adulte, la référence PSC prévoit 30 compressions puis 2 insufflations. Après avoir libéré les voies aériennes, pince le nez, ouvre légèrement la bouche et insuffle progressivement jusqu’au début du soulèvement de la poitrine. Réalise les deux insufflations sans prolonger la pause. Si elles ne sont pas possibles, poursuis les compressions en continu à 100 à 120 par minute et suis l’opérateur.",
         "question": "Que faire si tu ne peux pas effectuer les insufflations ?",
-        "reponse": "Poursuivre les compressions thoraciques en continu et suivre l’opérateur."
+        "reponse": "Poursuivre les compressions thoraciques en continu et suivre l’opérateur.",
+        "image": "images/cours_arret_cardiaque/etape_04_insufflations_et_cycles.png"
       },
       {
         "id": "etape_05",
         "titre": "Enfant et nourrisson",
         "explication": "La technique dépend de la taille. Chez l’enfant, une main peut comprimer le sternum d’environ un tiers de l’épaisseur du thorax, soit environ 5 cm. Chez le nourrisson, la référence PSC décrit une technique avec les deux pouces et une profondeur d’environ un tiers du thorax, soit 4 cm. Les cycles enseignés sont de 15 compressions pour 2 insufflations. Fais vérifier les gestes adaptés sur mannequin et suis les consignes des secours.",
         "question": "Pourquoi adapter les compressions à la taille ?",
-        "reponse": "La profondeur et la technique doivent être adaptées au thorax de l’enfant ou du nourrisson."
+        "reponse": "La profondeur et la technique doivent être adaptées au thorax de l’enfant ou du nourrisson.",
+        "image": "images/cours_arret_cardiaque/etape_05_enfant_et_nourrisson.png"
       },
       {
         "id": "etape_06",
         "titre": "Utiliser le défibrillateur",
         "explication": "Allume le défibrillateur et suis ses messages. Place les électrodes sur la poitrine nue et sèche selon le schéma de l’appareil. Personne ne doit toucher la victime pendant l’analyse ou le choc. Reprends aussitôt les compressions après le choc ou si aucun choc n’est conseillé.",
         "question": "Faut-il arrêter la réanimation si l’appareil ne conseille pas de choc ?",
-        "reponse": "Non. Reprendre immédiatement les compressions et suivre les indications."
+        "reponse": "Non. Reprendre immédiatement les compressions et suivre les indications.",
+        "image": "images/cours_arret_cardiaque/etape_06_utiliser_le_defibrillateur.png"
       },
       {
         "id": "etape_07",
         "titre": "Poursuivre et relayer",
         "explication": "Continue jusqu’au relais des professionnels, à la reprise de signes de vie et d’une respiration normale, ou si tu ne peux plus poursuivre en sécurité. Avec plusieurs sauveteurs, relayez les compressions pour limiter la fatigue, en réduisant les pauses. Réévalue si la victime reprend une respiration normale.",
         "question": "Pourquoi limiter les interruptions des compressions ?",
-        "reponse": "Elles interrompent la circulation artificielle produite par la réanimation."
+        "reponse": "Elles interrompent la circulation artificielle produite par la réanimation.",
+        "image": "images/cours_arret_cardiaque/etape_07_poursuivre_et_relayer.png"
       }
     ],
     "objectifs": [
@@ -1050,7 +1113,8 @@
         "bonnes_reponses": [
           "100 à 120 compressions par minute et environ 5 cm, sans dépasser 6 cm."
         ],
-        "indice": "Rappelle-toi le rythme et la profondeur vus dans le cours."
+        "indice": "Rappelle-toi le rythme et la profondeur vus dans le cours.",
+        "situation": "Tu aides un adulte en arrêt cardiaque et tu mets en place une réanimation."
       },
       {
         "id": "quiz_03",
@@ -1065,7 +1129,8 @@
           "Ne toucher personne pendant l’analyse et le choc.",
           "Reprendre immédiatement les compressions après la décision de l’appareil."
         ],
-        "indice": "Suis les étapes données par l’appareil et reprends les compressions au bon moment."
+        "indice": "Suis les étapes données par l’appareil et reprends les compressions au bon moment.",
+        "situation": "Le défibrillateur est en train d’analyser le rythme de la personne."
       }
     ],
     "references": [
@@ -1106,35 +1171,40 @@
         "titre": "Écouter et observer",
         "explication": "Un malaise est une sensation inhabituelle, parfois brutale, dont la cause n’est pas toujours connue. Demande ce que la personne ressent, quand cela a commencé et si cela lui est déjà arrivé. Observe les signes sans poser toi-même un diagnostic.",
         "question": "Quelles informations sur le début du malaise sont utiles ?",
-        "reponse": "L’heure de début, la façon dont les symptômes sont apparus et leur évolution."
+        "reponse": "L’heure de début, la façon dont les symptômes sont apparus et leur évolution.",
+        "image": "images/cours_malaise/etape_01_ecouter_et_observer.png"
       },
       {
         "id": "etape_02",
         "titre": "Installer au repos",
         "explication": "Invite la personne à s’arrêter et à prendre une position confortable. Une personne gênée pour respirer préfère souvent être assise. Protège-la des intempéries et reste auprès d’elle si possible.",
         "question": "Comment adapter la position si la personne respire difficilement ?",
-        "reponse": "La laisser dans une position confortable facilitant la respiration, souvent assise, et demander une aide médicale urgente."
+        "reponse": "La laisser dans une position confortable facilitant la respiration, souvent assise, et demander une aide médicale urgente.",
+        "image": "images/cours_malaise/etape_02_installer_au_repos.png"
       },
       {
         "id": "etape_03",
         "titre": "Repérer les signes d’alerte",
         "explication": "Une douleur thoracique, une difficulté soudaine à parler, une faiblesse d’un côté du corps ou une gêne respiratoire peuvent signaler une urgence grave. Même si les signes diminuent, leur apparition doit être signalée rapidement. Demande un avis médical en cas de doute.",
         "question": "Pourquoi signaler une difficulté à parler même si elle disparaît ?",
-        "reponse": "Elle peut correspondre à une urgence nécessitant une évaluation rapide."
+        "reponse": "Elle peut correspondre à une urgence nécessitant une évaluation rapide.",
+        "image": "images/cours_malaise/etape_03_reperer_les_signes_d_alerte.png"
       },
       {
         "id": "etape_04",
         "titre": "Transmettre les informations",
         "explication": "Lors de l’appel, précise les symptômes observés, l’heure de début connue, les changements et les antécédents ou traitements que la personne peut communiquer. Réponds sans inventer les informations manquantes. Suis les consignes médicales.",
         "question": "Pourquoi noter l’heure de début d’un trouble soudain ?",
-        "reponse": "Elle peut aider les professionnels à décider de la prise en charge."
+        "reponse": "Elle peut aider les professionnels à décider de la prise en charge.",
+        "image": "images/cours_malaise/etape_04_transmettre_les_informations.png"
       },
       {
         "id": "etape_05",
         "titre": "Surveiller et éviter l’automédication",
         "explication": "Reste attentif à la conscience et à la respiration. N’administre pas de médicament de ta propre initiative. Aide la personne à prendre son traitement prescrit uniquement dans les conditions indiquées par les secours ou selon les consignes médicales adaptées. Si elle ne répond plus, applique la conduite correspondant à sa respiration.",
         "question": "Que faire si la personne devient inconsciente ?",
-        "reponse": "Vérifier rapidement sa respiration, alerter et appliquer la conduite adaptée à une respiration normale ou anormale."
+        "reponse": "Vérifier rapidement sa respiration, alerter et appliquer la conduite adaptée à une respiration normale ou anormale.",
+        "image": "images/cours_malaise/etape_05_surveiller_et_eviter_l_automedication.png"
       }
     ],
     "objectifs": [
@@ -1172,7 +1242,8 @@
           "Le traitement d’une autre personne peut être inadapté ou dangereux.",
           "Suivre les consignes médicales et des secours."
         ],
-        "indice": "Un médicament prescrit à quelqu’un d’autre peut ne pas convenir."
+        "indice": "Un médicament prescrit à quelqu’un d’autre peut ne pas convenir.",
+        "situation": "La personne te demande un médicament qui appartient à quelqu’un d’autre."
       },
       {
         "id": "quiz_03",
@@ -1189,7 +1260,8 @@
           "Surveiller la respiration.",
           "Noter les symptômes et les signes d’aggravation."
         ],
-        "indice": "Surveille les signes qui montrent une évolution de l’état."
+        "indice": "Surveille les signes qui montrent une évolution de l’état.",
+        "situation": "Tu restes auprès d’une personne après un malaise."
       }
     ],
     "references": [
@@ -1229,49 +1301,56 @@
         "titre": "Identifier la brûlure",
         "explication": "Une brûlure peut être causée par la chaleur, l’électricité ou un produit chimique. Sa gravité dépend de la profondeur, de l’étendue, de la localisation et de la cause. Une brûlure profonde peut parfois être peu douloureuse, ce qui ne signifie pas qu’elle est bénigne.",
         "question": "Pourquoi la douleur seule ne suffit-elle pas à juger la gravité ?",
-        "reponse": "Une lésion profonde peut être peu douloureuse. Il faut aussi considérer la cause, l’étendue et la localisation."
+        "reponse": "Une lésion profonde peut être peu douloureuse. Il faut aussi considérer la cause, l’étendue et la localisation.",
+        "image": "images/cours_brulure/etape_01_identifier_la_brulure.png"
       },
       {
         "id": "etape_02",
         "titre": "Brûlure thermique",
         "explication": "Éloigne la personne de la source de chaleur si cela peut se faire sans danger. Refroidis rapidement la zone avec de l’eau courante tempérée à faible pression. Retire les bijoux et vêtements proches seulement s’ils ne collent pas à la peau. Évite de refroidir tout le corps.",
         "question": "Que faire d’un vêtement collé à la brûlure ?",
-        "reponse": "Ne pas l’arracher. Refroidir la zone si approprié et suivre les consignes des secours."
+        "reponse": "Ne pas l’arracher. Refroidir la zone si approprié et suivre les consignes des secours.",
+        "image": "images/cours_brulure/etape_02_brulure_thermique.png"
       },
       {
         "id": "etape_03",
         "titre": "Reconnaître une brûlure grave",
         "explication": "Une brûlure profonde, étendue ou touchant notamment le visage, le cou, les mains ou les articulations peut être grave. Les brûlures chimiques et électriques demandent une prise en charge particulière. En cas de gravité, fais alerter dès le début du refroidissement et suis les consignes reçues.",
         "question": "Quand faut-il alerter sans attendre ?",
-        "reponse": "Si la brûlure est grave ou suspectée de l’être, notamment profonde, étendue, électrique ou chimique."
+        "reponse": "Si la brûlure est grave ou suspectée de l’être, notamment profonde, étendue, électrique ou chimique.",
+        "image": "images/cours_brulure/etape_03_reconnaitre_une_brulure_grave.png"
       },
       {
         "id": "etape_04",
         "titre": "Refroidir et protéger",
         "explication": "Pour une brûlure thermique grave récente, le référentiel décrit un refroidissement à l’eau tempérée pendant au moins dix minutes, idéalement vingt, selon les consignes et sans provoquer de refroidissement général. N’applique pas de glace ni de produit gras. Surveille la personne et protège-la du froid.",
         "question": "Pourquoi éviter la glace et surveiller le refroidissement général ?",
-        "reponse": "La glace peut aggraver la lésion et un refroidissement excessif peut provoquer une hypothermie."
+        "reponse": "La glace peut aggraver la lésion et un refroidissement excessif peut provoquer une hypothermie.",
+        "image": "images/cours_brulure/etape_04_refroidir_et_proteger.png"
       },
       {
         "id": "etape_05",
         "titre": "Brûlure électrique",
         "explication": "Ne touche pas la personne tant que le risque électrique n’est pas supprimé par un moyen sûr. Fais alerter les secours, car des lésions internes sont possibles malgré un aspect cutané limité. Suis les consignes de l’opérateur et surveille la respiration.",
         "question": "Pourquoi l’absence de grande marque visible ne rassure-t-elle pas après un accident électrique ?",
-        "reponse": "Des lésions internes ou un trouble cardiaque peuvent ne pas être visibles."
+        "reponse": "Des lésions internes ou un trouble cardiaque peuvent ne pas être visibles.",
+        "image": "images/cours_brulure/etape_05_brulure_electrique.png"
       },
       {
         "id": "etape_06",
         "titre": "Produit chimique ou inhalation",
         "explication": "Évite tout contact avec le produit et alerte les secours. En cas de projection sur la peau ou dans l’œil, un rinçage abondant et immédiat à l’eau est généralement indiqué, en évitant de contaminer les zones saines. Suis les consignes spécifiques au produit et communique son nom si tu le connais. En cas d’ingestion, ne fais pas vomir et demande immédiatement un avis spécialisé.",
         "question": "Quelles informations transmettre en cas de projection chimique ?",
-        "reponse": "Le produit si connu, le lieu de projection, l’heure et les symptômes, sans t’exposer."
+        "reponse": "Le produit si connu, le lieu de projection, l’heure et les symptômes, sans t’exposer.",
+        "image": "images/cours_brulure/etape_06_produit_chimique_ou_inhalation.png"
       },
       {
         "id": "etape_07",
         "titre": "Après une brûlure simple",
         "explication": "Après refroidissement d’une brûlure simple, protège-la avec un pansement adapté sans percer les cloques. Demande un avis médical en cas de doute, chez l’enfant ou si des signes d’infection apparaissent. La vaccination antitétanique peut aussi devoir être vérifiée.",
         "question": "Que faire si une cloque apparaît ?",
-        "reponse": "Ne pas la percer, protéger la zone et demander un avis si nécessaire."
+        "reponse": "Ne pas la percer, protéger la zone et demander un avis si nécessaire.",
+        "image": "images/cours_brulure/etape_07_apres_une_brulure_simple.png"
       }
     ],
     "objectifs": [
@@ -1294,7 +1373,8 @@
           "La localisation.",
           "La cause, par exemple électrique ou chimique."
         ],
-        "indice": "La douleur n’est pas le seul élément à observer."
+        "indice": "La douleur n’est pas le seul élément à observer.",
+        "situation": "Une personne présente une brûlure et dit ressentir peu de douleur."
       },
       {
         "id": "quiz_02",
@@ -1311,7 +1391,8 @@
           "Refroidir la brûlure à l’eau tempérée.",
           "Alerter rapidement et suivre les consignes."
         ],
-        "indice": "Pense à te mettre en sécurité, refroidir et alerter."
+        "indice": "Pense à te mettre en sécurité, refroidir et alerter.",
+        "situation": "Une personne vient de se brûler avec une source de chaleur."
       },
       {
         "id": "quiz_03",
@@ -1326,7 +1407,8 @@
           "Éviter d’arracher le vêtement collé.",
           "Le retrait peut aggraver la lésion."
         ],
-        "indice": "Le tissu collé peut protéger la peau en dessous."
+        "indice": "Le tissu collé peut protéger la peau en dessous.",
+        "situation": "Un vêtement semble collé à la peau brûlée."
       }
     ],
     "references": [
@@ -1367,35 +1449,40 @@
         "titre": "Reconnaître un traumatisme",
         "explication": "Après une chute ou un choc, une douleur vive, un gonflement, une déformation ou une difficulté à bouger peuvent signaler une lésion. Une fracture, une entorse ou une luxation ne se distinguent pas toujours à l’œil. Ne demande pas de mouvement douloureux pour vérifier.",
         "question": "Pourquoi ne pas demander de bouger un membre déformé ?",
-        "reponse": "Le mouvement pourrait aggraver une lésion."
+        "reponse": "Le mouvement pourrait aggraver une lésion.",
+        "image": "images/cours_traumatisme/etape_01_reconnaitre_un_traumatisme.png"
       },
       {
         "id": "etape_02",
         "titre": "Éviter les mouvements",
         "explication": "Demande à la personne de ne pas mobiliser la partie douloureuse. Ne tente pas de remettre un membre déformé en place. Laisse-la dans une position adaptée si elle est en sécurité et demande un avis aux secours.",
         "question": "Que faire si un membre semble déformé ?",
-        "reponse": "Éviter de le bouger ou de le réaligner, rassurer et demander une aide adaptée."
+        "reponse": "Éviter de le bouger ou de le réaligner, rassurer et demander une aide adaptée.",
+        "image": "images/cours_traumatisme/etape_02_eviter_les_mouvements.png"
       },
       {
         "id": "etape_03",
         "titre": "Tête, cou et dos",
         "explication": "Un choc à la tête, au cou ou au dos peut être grave même si les signes apparaissent plus tard. Évite les déplacements inutiles et demande de ne pas bouger la tête si une lésion cervicale est suspectée. Signale rapidement une perte de connaissance, des vomissements ou une somnolence inhabituelle.",
         "question": "Quels signes après un choc à la tête doivent être signalés rapidement ?",
-        "reponse": "Une perte de connaissance, des vomissements, une somnolence inhabituelle ou des maux de tête persistants."
+        "reponse": "Une perte de connaissance, des vomissements, une somnolence inhabituelle ou des maux de tête persistants.",
+        "image": "images/cours_traumatisme/etape_03_tete_cou_et_dos.png"
       },
       {
         "id": "etape_04",
         "titre": "Thorax et abdomen",
         "explication": "Après un choc au thorax ou à l’abdomen, une douleur ou une difficulté à respirer peut évoquer une atteinte interne. Fais alerter rapidement et laisse la personne dans la position où elle respire le mieux, sans déplacement inutile. Surveille sa conscience et sa respiration.",
         "question": "Pourquoi une douleur abdominale après un choc peut-elle être préoccupante ?",
-        "reponse": "Une lésion interne est possible même sans plaie visible."
+        "reponse": "Une lésion interne est possible même sans plaie visible.",
+        "image": "images/cours_traumatisme/etape_04_thorax_et_abdomen.png"
       },
       {
         "id": "etape_05",
         "titre": "Protéger et transmettre",
         "explication": "Protège la personne du froid ou de la chaleur et reste auprès d’elle. Explique ce qui se passe et transmets aux secours le mécanisme du choc, les douleurs et leur évolution. Réévalue si son état change.",
         "question": "Quelles informations transmettre après une chute ?",
-        "reponse": "La hauteur ou les circonstances connues, la zone douloureuse, les signes observés et leur évolution."
+        "reponse": "La hauteur ou les circonstances connues, la zone douloureuse, les signes observés et leur évolution.",
+        "image": "images/cours_traumatisme/etape_05_proteger_et_transmettre.png"
       }
     ],
     "objectifs": [
@@ -1431,7 +1518,8 @@
           "Une lésion interne peut exister sans déformation visible.",
           "Certaines conséquences peuvent apparaître plus tard."
         ],
-        "indice": "L’apparence extérieure ne montre pas toujours toutes les lésions."
+        "indice": "L’apparence extérieure ne montre pas toujours toutes les lésions.",
+        "situation": "Une personne vient de subir un choc. Tu ne vois pas de déformation extérieure."
       },
       {
         "id": "quiz_03",
@@ -1446,7 +1534,8 @@
           "Éviter de remettre le membre en place.",
           "Ne pas demander de mouvements pour tester sa solidité."
         ],
-        "indice": "Ne cherche pas à tester ou corriger la position du membre."
+        "indice": "Ne cherche pas à tester ou corriger la position du membre.",
+        "situation": "Après un accident, le bras d’une personne semble déformé."
       }
     ],
     "references": [
@@ -1486,42 +1575,48 @@
         "titre": "Évaluer la plaie",
         "explication": "Une plaie est une lésion de la peau, parfois des tissus sous-jacents. Observe son emplacement, sa profondeur apparente, son mécanisme et le saignement. Une plaie profonde, étendue, pénétrante ou située au thorax, à l’abdomen ou à l’œil peut être grave.",
         "question": "Quels éléments rendent une plaie préoccupante ?",
-        "reponse": "Sa profondeur, son étendue, sa localisation, son mécanisme ou un saignement important."
+        "reponse": "Sa profondeur, son étendue, sa localisation, son mécanisme ou un saignement important.",
+        "image": "images/cours_plaie/etape_01_evaluer_la_plaie.png"
       },
       {
         "id": "etape_02",
         "titre": "Plaie simple",
         "explication": "Pour une petite plaie superficielle, lave-toi les mains puis nettoie la plaie à l’eau propre. Du savon peut aider si elle est souillée. Sèche la peau autour et protège avec un pansement adapté. Vérifie que le saignement est faible et contrôlé.",
         "question": "Dans quel ordre effectuer les soins d’une petite plaie ?",
-        "reponse": "Hygiène des mains, nettoyage, séchage autour de la plaie puis protection."
+        "reponse": "Hygiène des mains, nettoyage, séchage autour de la plaie puis protection.",
+        "image": "images/cours_plaie/etape_02_plaie_simple.png"
       },
       {
         "id": "etape_03",
         "titre": "Prévenir l’infection",
         "explication": "Une plaie peut s’infecter dans les jours suivants. Une rougeur qui s’étend, une chaleur locale, une douleur croissante, un écoulement ou de la fièvre justifient un avis médical. La vaccination contre le tétanos doit être vérifiée selon la situation.",
         "question": "Quels changements après une plaie nécessitent un avis médical ?",
-        "reponse": "Une rougeur croissante, une chaleur, une douleur accrue, un écoulement ou de la fièvre."
+        "reponse": "Une rougeur croissante, une chaleur, une douleur accrue, un écoulement ou de la fièvre.",
+        "image": "images/cours_plaie/etape_03_prevenir_l_infection.png"
       },
       {
         "id": "etape_04",
         "titre": "Plaie grave",
         "explication": "Alerte les secours pour une plaie grave et surveille la personne. Ne retire jamais un objet enfoncé dans la plaie. Si une hémorragie est présente, contrôle-la selon les consignes adaptées sans appuyer sur l’objet. Ne donne pas à boire ou à manger sans avis.",
         "question": "Pourquoi laisser en place un objet enfoncé ?",
-        "reponse": "Son retrait peut aggraver la lésion ou le saignement."
+        "reponse": "Son retrait peut aggraver la lésion ou le saignement.",
+        "image": "images/cours_plaie/etape_04_plaie_grave.png"
       },
       {
         "id": "etape_05",
         "titre": "Localisations particulières",
         "explication": "Une plaie au thorax, à l’abdomen ou à l’œil exige une prise en charge urgente. La position d’attente dépend de la localisation et de la respiration. Ne comprime pas un œil blessé et suis les consignes de l’opérateur pour installer la personne.",
         "question": "Pourquoi préciser la localisation exacte de la plaie ?",
-        "reponse": "Elle aide les secours à évaluer la gravité et à conseiller une position adaptée."
+        "reponse": "Elle aide les secours à évaluer la gravité et à conseiller une position adaptée.",
+        "image": "images/cours_plaie/etape_05_localisations_particulieres.png"
       },
       {
         "id": "etape_06",
         "titre": "Partie du corps arrachée",
         "explication": "En cas d’amputation traumatique, la priorité est de contrôler le saignement et d’alerter. Si la partie séparée est disponible, protège-la dans un emballage propre et étanche, conservé au frais sans contact direct avec la glace. Note l’heure et remets-la aux secours si cela ne retarde pas les gestes vitaux.",
         "question": "Pourquoi éviter le contact direct de la partie amputée avec la glace ?",
-        "reponse": "Le froid direct peut endommager les tissus."
+        "reponse": "Le froid direct peut endommager les tissus.",
+        "image": "images/cours_plaie/etape_06_partie_du_corps_arrachee.png"
       }
     ],
     "objectifs": [
@@ -1544,7 +1639,8 @@
           "Sa localisation.",
           "L’importance du saignement."
         ],
-        "indice": "Observe la profondeur, l’emplacement et le saignement."
+        "indice": "Observe la profondeur, l’emplacement et le saignement.",
+        "situation": "Tu compares une éraflure superficielle et une blessure qui semble plus profonde."
       },
       {
         "id": "quiz_02",
@@ -1561,7 +1657,8 @@
           "Une douleur ou une chaleur qui augmente.",
           "Un écoulement ou de la fièvre."
         ],
-        "indice": "Pense aux changements qui apparaissent autour de la plaie avec le temps."
+        "indice": "Pense aux changements qui apparaissent autour de la plaie avec le temps.",
+        "situation": "Une personne revient plusieurs jours après une blessure et te décrit des changements."
       },
       {
         "id": "quiz_03",

@@ -17,11 +17,32 @@
             {% if slide.type == "etape" %}
                 <span class="etiquette">Cours</span>
                 <h2>{{ slide.contenu.titre }}</h2>
-                <p>{{ slide.contenu.explication }}</p>
+                <img class="image-etape" src="{{ url_for('static', filename=slide.contenu.image) }}" alt="{{ slide.contenu.titre }}">
+                <div class="defi-etape">
+                    <span>À toi de réfléchir</span>
+                    <p>{{ slide.contenu.question }}</p>
+                </div>
+                <details class="reponse-etape">
+                    <summary>Voir la réponse et l’explication</summary>
+                    <p>{{ slide.contenu.reponse }}</p>
+                    <div class="explication-etape">
+                        <h3>À retenir</h3>
+                        <p>{{ slide.contenu.explication }}</p>
+                    </div>
+                </details>
             {% elif slide.type == "quiz" %}
                 <span class="etiquette">Quiz</span>
-                <h2>Question</h2>
-                <p>{{ slide.contenu.question }}</p>
+                <h2>Défi : que ferais-tu ?</h2>
+                {% if slide.contenu.situation %}
+                    <div class="situation-qcm">
+                        <span>Situation</span>
+                        <p>{{ slide.contenu.situation }}</p>
+                    </div>
+                {% endif %}
+                <div class="question-qcm">
+                    <span>Ta mission</span>
+                    <p>{{ slide.contenu.question }}</p>
+                </div>
                 <p class="consigne-qcm">Coche toutes les réponses qui te semblent justes. Il peut y en avoir plusieurs.</p>
                 {% if score != "correcte" and essais < 2 %}
                     <form method="post" action="#qcm" id="qcm">
